@@ -31,8 +31,8 @@ if __name__ == "__main__":
     output_path= "data/processed/infosys-ar-24-chunks.json"
     with open(output_path,"w",encoding="utf-8") as file:
         json.dump(chunks,file,indent=4,ensure_ascii=False)
-    print(f"Total chunks created are: {len(chunks)}")
-    print("\nFirst chunks:\n")
-    print(chunks[0]["text"])
-    print("\nFirst chunk metadata:\n")
-    print(chunks[0]["metadata"])    
+    # print(f"Total chunks created are: {len(chunks)}")
+    # print("\nFirst chunks:\n")
+    # print(chunks[0]["text"])
+    # print("\nFirst chunk metadata:\n")
+    # print(chunks[0]["metadata"])    
