@@ -1,59 +1,23 @@
-import sys
-from pathlib import Path
+from .embeddings import model
+from .vector_store import collection
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+def search_documents(user_query,top_k=5):
+    user_question=model.encode(user_query)
 
-try:
-    from .embeddings import model
-    from .vector_store import collection
-except ImportError:
-    from src.retrieval.embeddings import model
-    from src.retrieval.vector_store import collection
-
-
-def search_documents(query, n_results=3):
-    query_embedding = model.encode(query).tolist()
-
-    basic = collection.query(
-        query_embeddings=[query_embedding],
-        n_results=n_results,
-        include=["documents", "metadatas", "distances"]
+    results=collection.query(
+        query_texts=user_query,
+        n_results=top_k,
+        include=['documents','metadatas','distances']
     )
 
-    expanded = collection.query(
-        query_embeddings=[query_embedding],
-        n_results=10,
-        include=["documents", "metadatas", "distances"]
-    )
-
-    filtered = collection.query(
-        query_embeddings=[query_embedding],
-        n_results=5,
-        where={"financial_year": "FY2024"},
-        include=["documents", "metadatas", "distances"]
-    )
-
-    return [basic, expanded, filtered]
+    return results
 
 
-if __name__ == "__main__":
-    if hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(encoding="utf-8")
-
-    query = "what is the revenue of infosys in 2024?"
-    experiments = search_documents(query)
-    names = ["Experiment A: Basic retrieval",
-             "Experiment B: More chunks",
-             "Experiment C: Metadata-filtered retrieval"]
-
-    for name, results in zip(names, experiments):
-        print(f"\n{name}")
-        for i, (document, metadata, distance) in enumerate(zip(
-            results["documents"][0],
-            results["metadatas"][0],
-            results["distances"][0]
-        ), start=1):
-            print(f"\n--- Result {i} ---")
-            print(document)
-            print(metadata)
-            print(distance)
+# if __name__ == "__main__":
+#     user_query="tell me about the revenue and profit of infosys in 2024"
+#     answer=search_documents(user_query)
+#     for i in range(len(answer['documents'][0])):
+#         print(f"\n--->results {i+1}<---\n")
+#         print(f"{answer['documents'][0][i]}")
+#         print(f"{answer['metadatas'][0][i]}")
+#         print(f"{answer['distances'][0][i]}")
