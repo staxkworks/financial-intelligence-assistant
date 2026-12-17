@@ -22,7 +22,7 @@ clearly state that you don't have enough information.
 Do not invent financial figures or facts.
 """
 
-user_question=input()
+user_question=input("enter your question: ")
 def finalcontext(user_question):
     result=search_documents(user_question)
     context="\n\n".join(result["documents"][0])
