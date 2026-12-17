@@ -48,5 +48,5 @@ collection.add(
     metadatas=metadatas
 )
 
-print("Successfully inserted chunks!")
-print("Total chunks:", collection.count())
+# print("Successfully inserted chunks!")
+# print("Total chunks:", collection.count())

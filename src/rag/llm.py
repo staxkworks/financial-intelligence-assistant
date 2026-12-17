@@ -15,6 +15,7 @@ system_prompt="""
 You are a financial research assistant.
 
 Answer questions using only the provided context.
+and include the sources of the information correctly and mention them.
 
 If the answer is not available in the context,
 clearly state that you don't have enough information.
@@ -33,7 +34,7 @@ def chat(system_prompt,user_question):
              {"role":"user","content":f"""context :{finalcontext(user_question)},
              user_question: {user_question}"""}]
     
-    model="gemini-4-hydrogen"
+    model="gemini-3.5-flash-lite"
     response=client.chat.completions.create(model=model,messages=message)
     output = response.choices[0].message.content
     return output
