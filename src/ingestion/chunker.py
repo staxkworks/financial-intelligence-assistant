@@ -31,10 +31,23 @@ if __name__ == "__main__":
     output_path= "data/processed/infosys-ar-24-chunks.json"
     with open(output_path,"w",encoding="utf-8") as file:
         json.dump(chunks,file,indent=4,ensure_ascii=False)
-    for i, chunk in enumerate(chunks[:3]):
-        print(f"\n--- Chunk {i+1} ---")
-        print(chunk)
-        print(f"Length: {len(chunk)}")
+    # for i, chunk in enumerate(chunks[:3], start=1):
+    #     print(f"\n--- Chunk {i} ---")
+
+    #     if isinstance(chunk, dict):
+    #         print("Metadata:", chunk.get("metadata", {}))
+    #         print("Text:", chunk.get("text", "")[:500])
+    #     else:
+    #         print(chunk[:500])
+    # text_2 = chunks[1].get("text", "")
+    # text_3 = chunks[2].get("text", "")
+
+    # print("Chunk 2 length:", len(text_2))
+    # print("Chunk 3 length:", len(text_3))
+    # print("Last 300 characters of Chunk 2:")
+    # print(text_2[-300:])
+    # print("\nFirst 300 characters of Chunk 3:")
+    # print(text_3[:300])
     # print(f"Total chunks created are: {len(chunks)}")
     # print("\nFirst chunks:\n")
     # print(chunks[0]["text"])
