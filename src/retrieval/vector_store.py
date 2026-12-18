@@ -1,5 +1,6 @@
-
 import json
+import glob
+import os
 import chromadb
 
 from .embeddings import model
@@ -15,38 +16,50 @@ collection = client.get_or_create_collection(
 )
 
 
-# 2. Load our chunks
-with open(
-    "data/processed/infosys-ar-24-chunks.json",
-    "r",
-    encoding="utf-8"
-) as file:
-    chunks = json.load(file)
+# 2. Find all chunk files in data/processed
+chunk_files = glob.glob("data/processed/*-chunks.json")
 
+all_texts = []
+all_embeddings = []
+all_ids = []
+all_metadatas = []
 
-# 3. Extract text
-texts = [chunk["text"] for chunk in chunks]
+global_idx = 0
 
+for file_path in chunk_files:
+    file_name = os.path.basename(file_path)
+    file_prefix = file_name.replace("-chunks.json", "")
+    
+    with open(file_path, "r", encoding="utf-8") as file:
+        chunks = json.load(file)
+    
+    for i, chunk in enumerate(chunks):
+        text = chunk["text"]
+        metadata = chunk.get("metadata", {})
+        # Include source file in metadata if not already present
+        if "source" not in metadata:
+            metadata["source"] = file_name
+            
+        chunk_id = f"{file_prefix}_chunk_{i}"
+        
+        all_texts.append(text)
+        all_metadatas.append(metadata)
+        all_ids.append(chunk_id)
 
-# 4. Generate embeddings in a batch
-embeddings = model.encode(texts).tolist()
+if all_texts:
+    # 3. Generate embeddings in batches (or all at once)
+    print(f"Generating embeddings for {len(all_texts)} total chunks across {len(chunk_files)} files...")
+    all_embeddings = model.encode(all_texts).tolist()
 
+    # 4. Store everything in ChromaDB
+    collection.add(
+        ids=all_ids,
+        documents=all_texts,
+        embeddings=all_embeddings,
+        metadatas=all_metadatas
+    )
 
-# 5. Generate unique IDs
-ids = [f"chunk_{i}" for i in range(len(chunks))]
-
-
-# 6. Extract metadata
-metadatas = [chunk["metadata"] for chunk in chunks]
-
-
-# 7. Store everything
-collection.add(
-    ids=ids,
-    documents=texts,
-    embeddings=embeddings,
-    metadatas=metadatas
-)
-
-# print("Successfully inserted chunks!")
-# print("Total chunks:", collection.count())
+    print("Successfully inserted chunks!")
+    print("Total chunks in collection:", collection.count())
+else:
+    print("No chunks found to insert.")
