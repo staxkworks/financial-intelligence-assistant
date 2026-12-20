@@ -16,28 +16,25 @@ system_prompt="""
 You are a financial research assistant.
 
 Answer questions using only the provided context.
-and include the sources of the information correctly and mention them.
+and include the sources of the information correctly and mention them,
+including page numbers.
 
 If the answer is not available in the context,
 clearly state that you don't have enough information.
 
 Do not invent financial figures or facts.
 """
-
-for i,ques in enumerate(evaluation_cases):
-    user_question=ques['question']
-    def finalcontext(user_question):
+user_question=input("enter the user question: ")
+def finalcontext(user_question):
         result=search_documents(user_question)
         context="\n\n".join(result["documents"][0])
         return context
 
-    message=[{"role":"system","content":system_prompt},
+message=[{"role":"system","content":system_prompt},
             {"role":"user","content":f"""context :{finalcontext(user_question)},
             user_question: {user_question}"""}]
     
-    model="gemini-3.5-flash-lite"
-    response=client.chat.completions.create(model=model,messages=message)
-    output = response.choices[0].message.content
-    print(f"output to question {i+1} which is {ques['question']}\n")
-    print(output)
-    print("\n")
+model="gemini-3.5-flash-lite"
+response=client.chat.completions.create(model=model,messages=message)
+output = response.choices[0].message.content
+print(output)

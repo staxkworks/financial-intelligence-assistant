@@ -52,7 +52,7 @@ if all_texts:
     all_embeddings = model.encode(all_texts).tolist()
 
     # 4. Store everything in ChromaDB
-    collection.add(
+    collection.upsert(
         ids=all_ids,
         documents=all_texts,
         embeddings=all_embeddings,
