@@ -1,17 +1,23 @@
 try:
     from .embeddings import model
     from .vector_store import collection
+    from .schemas import SearchQuery
 except ImportError:
     from embeddings import model
     from vector_store import collection
+    from schemas import SearchQuery
 
 def retrieve_all(user_query, top_k=5):
     """
     Search all available financial years.
     """
+    query= SearchQuery(
+        user_query=user_query,
+        top_k=top_k
+    )
     results = collection.query(
-        query_texts=[user_query],
-        n_results=top_k,
+        query_texts=[query.user_query],
+        n_results=query.top_k,
         include=['documents', 'metadatas', 'distances']
     )
     return results
@@ -20,10 +26,15 @@ def retrieve_by_year(user_query, financial_year, top_k=5):
     """
     Search a particular financial year (e.g., 'FY2024', 'FY2025', 'FY2026').
     """
+    query= SearchQuery(
+            user_query=user_query,
+            top_k=top_k,
+            financial_year=financial_year
+        )
     results = collection.query(
         query_texts=[user_query],
         n_results=top_k,
-        where={"financial_year": financial_year},
+        where={"financial_year": query.financial_year},
         include=['documents', 'metadatas', 'distances']
     )
     return results
@@ -32,10 +43,15 @@ def retrieve_multiple_years(user_query, financial_years, top_k=5):
     """
     Search selected financial years (e.g., ['FY2024', 'FY2025']).
     """
+    query=SearchQuery(
+        user_query=user_query,
+        top_k=top_k,
+        financial_years=financial_years
+    )
     results = collection.query(
-        query_texts=[user_query],
-        n_results=top_k,
-        where={"financial_year": {"$in": financial_years}},
+        query_texts=[query.user_query],
+        n_results=query.top_k,
+        where={"financial_year": {"$in": query.financial_years}},
         include=['documents', 'metadatas', 'distances']
     )
     return results
