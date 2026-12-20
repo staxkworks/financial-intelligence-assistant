@@ -56,4 +56,4 @@ def chunk_all_extracted_files(processed_dir="data/processed"):
 
 if __name__ == "__main__":
     chunk_all_extracted_files()
-    print("\nAll files chunked successfully.")
+    # print("\nAll files chunked successfully.")

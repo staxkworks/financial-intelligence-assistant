@@ -59,7 +59,7 @@ if all_texts:
         metadatas=all_metadatas
     )
 
-    print("Successfully inserted chunks!")
-    print("Total chunks in collection:", collection.count())
-else:
-    print("No chunks found to insert.")
+#     print("Successfully inserted chunks!")
+#     print("Total chunks in collection:", collection.count())
+# else:
+#     print("No chunks found to insert.")
