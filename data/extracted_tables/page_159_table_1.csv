@@ -1,0 +1,19 @@
+Essential indicators,,,
+"1. Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format",,,
+Parameter,,Fiscal 2024 (in GJ),Fiscal 2023 (in GJ)
+From renewable sources,,,
+Total electricity consumption (A),,"4,85,753","3,59,644"
+Total fuel consumption (B),,0,0
+Energy consumption through other sources (C),,0,0
+Total energy consumption (A + B + C),,"4,85,753","3,59,644"
+From non-renewable sources,,,
+Total electricity consumption (D),,"3,12,952","3,52,490"
+Total fuel consumption (E),,"40,743","38,852"
+Energy consumption through other sources (F),,0,0
+Total energy consumed from non- renewable sources (D + E + F),,"3,53,695","3,91,342"
+Total energy consumed (A + B + C + D + E + F)(1),,"8,39,448","7,50,986"
+Energy intensity per rupee of turnover (Total energy consumed / revenue from operations),,0.000000546,0.000000512
+"Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy
+consumed / Revenue from operations adjusted for PPP)(2)",,0.00001224,0.00001134
+Energy intensity in terms of physical output (GJ / capita / annum),,2.46,2.04
+Energy intensity (optional) – the relevant metric may be selected by the entity,,Nil,Nil

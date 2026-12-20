@@ -1,0 +1,11 @@
+Total waste generated (in metric tonnes),,
+Plastic waste (A),132.80,128.58
+E-waste (B),470.41,813.37
+Biomedical waste (C),124.84,106.02
+Construction and demolition waste (D),"38,340.11*","10,861.63"
+Battery waste (E),139.23,132.64
+Radioactive waste (F),0.12,3.62
+"Other hazardous waste. Please specify, if any. (G)",98.68 (1),57.47
+"Other non-hazardous waste generated (H). Please specify, if any. (Break-up by composition i.e. by
+materials relevant to the sector)","10,277.39 (2)","8,956.44"
+Total (A + B + C + D + E + F + G + H)(3),"49,583.58","21,059.77"
