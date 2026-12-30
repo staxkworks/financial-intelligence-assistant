@@ -9,24 +9,30 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
     - name: Checkout code
       uses: actions/checkout@v4
 
-    - name: Set up Python 3.11
+    - name: Set up Python
       uses: actions/setup-python@v5
       with:
-        python-version: '3.11'
-        cache: 'pip'
+        python-version: "3.11"
+        cache: pip
 
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
-        pip install -r requirements.txt
+        python -m pip install -r requirements.txt
 
-    - name: Run evaluation test suite
+    - name: Run unit tests
+      run: |
+        python -m unittest tests/test_multi_year_comparison.py
+        python -m unittest financial_calculations/test_calculations.py
+
+    - name: Run evaluation suite
       env:
-        GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+        HF_HOME: ${{ runner.temp }}/huggingface
       run: |
         python -m unittest tests/run_evaluation.py

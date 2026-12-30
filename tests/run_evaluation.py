@@ -20,7 +20,11 @@ class FinancialAssistantEvaluator(unittest.TestCase):
 
     def setUp(self):
         metrics_path = Path("data/extracted_financials/structured_financial_metrics.json")
-        self.extracted_records = json.load(open(metrics_path, "r", encoding="utf-8")) if metrics_path.exists() else []
+        if metrics_path.exists():
+            with metrics_path.open("r", encoding="utf-8") as metrics_file:
+                self.extracted_records = json.load(metrics_file)
+        else:
+            self.extracted_records = []
 
     def test_1_rag_retrieval_metrics(self):
         print("\n--- RAG Retrieval Evaluation (Precision@K & Recall@K) ---")
