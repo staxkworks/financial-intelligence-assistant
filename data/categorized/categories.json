@@ -1,0 +1,1762 @@
+[
+    {
+        "item number": 1,
+        "csv_file name": "page_100_table_1_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 2,
+        "csv_file name": "page_101_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 3,
+        "csv_file name": "page_101_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 4,
+        "csv_file name": "page_103_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 5,
+        "csv_file name": "page_104_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 6,
+        "csv_file name": "page_105_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 7,
+        "csv_file name": "page_105_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 8,
+        "csv_file name": "page_105_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 9,
+        "csv_file name": "page_105_table_4_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 10,
+        "csv_file name": "page_108_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 11,
+        "csv_file name": "page_108_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 12,
+        "csv_file name": "page_110_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 13,
+        "csv_file name": "page_111_table_1_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 14,
+        "csv_file name": "page_111_table_2_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 15,
+        "csv_file name": "page_112_table_1_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 16,
+        "csv_file name": "page_112_table_2_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 17,
+        "csv_file name": "page_112_table_3_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 18,
+        "csv_file name": "page_113_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 19,
+        "csv_file name": "page_114_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 20,
+        "csv_file name": "page_115_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 21,
+        "csv_file name": "page_115_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 22,
+        "csv_file name": "page_117_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 23,
+        "csv_file name": "page_11_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 24,
+        "csv_file name": "page_120_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 25,
+        "csv_file name": "page_122_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 26,
+        "csv_file name": "page_123_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 27,
+        "csv_file name": "page_124_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 28,
+        "csv_file name": "page_128_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 29,
+        "csv_file name": "page_12_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 30,
+        "csv_file name": "page_12_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 31,
+        "csv_file name": "page_12_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 32,
+        "csv_file name": "page_12_table_4_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 33,
+        "csv_file name": "page_130_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 34,
+        "csv_file name": "page_131_table_1_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 35,
+        "csv_file name": "page_131_table_2_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 36,
+        "csv_file name": "page_131_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 37,
+        "csv_file name": "page_131_table_4_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 38,
+        "csv_file name": "page_132_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 39,
+        "csv_file name": "page_132_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 40,
+        "csv_file name": "page_133_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 41,
+        "csv_file name": "page_133_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 42,
+        "csv_file name": "page_133_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 43,
+        "csv_file name": "page_133_table_4_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 44,
+        "csv_file name": "page_134_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 45,
+        "csv_file name": "page_134_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 46,
+        "csv_file name": "page_135_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 47,
+        "csv_file name": "page_136_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 48,
+        "csv_file name": "page_137_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 49,
+        "csv_file name": "page_138_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 50,
+        "csv_file name": "page_139_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 51,
+        "csv_file name": "page_139_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 52,
+        "csv_file name": "page_13_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 53,
+        "csv_file name": "page_13_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 54,
+        "csv_file name": "page_13_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 55,
+        "csv_file name": "page_140_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 56,
+        "csv_file name": "page_140_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 57,
+        "csv_file name": "page_141_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 58,
+        "csv_file name": "page_141_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 59,
+        "csv_file name": "page_141_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 60,
+        "csv_file name": "page_142_table_1_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 61,
+        "csv_file name": "page_142_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 62,
+        "csv_file name": "page_143_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 63,
+        "csv_file name": "page_144_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 64,
+        "csv_file name": "page_145_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 65,
+        "csv_file name": "page_145_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 66,
+        "csv_file name": "page_146_table_1_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 67,
+        "csv_file name": "page_146_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 68,
+        "csv_file name": "page_146_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 69,
+        "csv_file name": "page_147_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 70,
+        "csv_file name": "page_147_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 71,
+        "csv_file name": "page_147_table_3_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 72,
+        "csv_file name": "page_148_table_1_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 73,
+        "csv_file name": "page_148_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 74,
+        "csv_file name": "page_149_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 75,
+        "csv_file name": "page_150_table_1_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 76,
+        "csv_file name": "page_150_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 77,
+        "csv_file name": "page_150_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 78,
+        "csv_file name": "page_151_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 79,
+        "csv_file name": "page_152_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 80,
+        "csv_file name": "page_153_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 81,
+        "csv_file name": "page_154_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 82,
+        "csv_file name": "page_155_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 83,
+        "csv_file name": "page_155_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 84,
+        "csv_file name": "page_156_table_1_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 85,
+        "csv_file name": "page_156_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 86,
+        "csv_file name": "page_157_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 87,
+        "csv_file name": "page_158_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 88,
+        "csv_file name": "page_159_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 89,
+        "csv_file name": "page_15_table_1_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 90,
+        "csv_file name": "page_160_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 91,
+        "csv_file name": "page_161_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 92,
+        "csv_file name": "page_161_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 93,
+        "csv_file name": "page_161_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 94,
+        "csv_file name": "page_162_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 95,
+        "csv_file name": "page_162_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 96,
+        "csv_file name": "page_163_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 97,
+        "csv_file name": "page_164_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 98,
+        "csv_file name": "page_165_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 99,
+        "csv_file name": "page_166_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 100,
+        "csv_file name": "page_166_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 101,
+        "csv_file name": "page_166_table_3_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 102,
+        "csv_file name": "page_167_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 103,
+        "csv_file name": "page_168_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 104,
+        "csv_file name": "page_169_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 105,
+        "csv_file name": "page_170_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 106,
+        "csv_file name": "page_170_table_2_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 107,
+        "csv_file name": "page_170_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 108,
+        "csv_file name": "page_170_table_4_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 109,
+        "csv_file name": "page_171_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 110,
+        "csv_file name": "page_171_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 111,
+        "csv_file name": "page_172_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 112,
+        "csv_file name": "page_172_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 113,
+        "csv_file name": "page_173_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 114,
+        "csv_file name": "page_173_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 115,
+        "csv_file name": "page_174_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 116,
+        "csv_file name": "page_174_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 117,
+        "csv_file name": "page_175_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 118,
+        "csv_file name": "page_179_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 119,
+        "csv_file name": "page_180_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 120,
+        "csv_file name": "page_187_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 121,
+        "csv_file name": "page_188_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 122,
+        "csv_file name": "page_190_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 123,
+        "csv_file name": "page_191_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 124,
+        "csv_file name": "page_192_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 125,
+        "csv_file name": "page_193_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 126,
+        "csv_file name": "page_194_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 127,
+        "csv_file name": "page_195_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 128,
+        "csv_file name": "page_196_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 129,
+        "csv_file name": "page_197_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 130,
+        "csv_file name": "page_198_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 131,
+        "csv_file name": "page_199_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 132,
+        "csv_file name": "page_199_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 133,
+        "csv_file name": "page_200_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 134,
+        "csv_file name": "page_201_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 135,
+        "csv_file name": "page_203_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 136,
+        "csv_file name": "page_204_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 137,
+        "csv_file name": "page_205_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 138,
+        "csv_file name": "page_205_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 139,
+        "csv_file name": "page_205_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 140,
+        "csv_file name": "page_206_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 141,
+        "csv_file name": "page_206_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 142,
+        "csv_file name": "page_207_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 143,
+        "csv_file name": "page_208_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 144,
+        "csv_file name": "page_208_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 145,
+        "csv_file name": "page_209_table_1_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 146,
+        "csv_file name": "page_209_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 147,
+        "csv_file name": "page_209_table_3_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 148,
+        "csv_file name": "page_209_table_4_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 149,
+        "csv_file name": "page_209_table_5_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 150,
+        "csv_file name": "page_209_table_6_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 151,
+        "csv_file name": "page_210_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 152,
+        "csv_file name": "page_210_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 153,
+        "csv_file name": "page_211_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 154,
+        "csv_file name": "page_212_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 155,
+        "csv_file name": "page_213_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 156,
+        "csv_file name": "page_213_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 157,
+        "csv_file name": "page_214_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 158,
+        "csv_file name": "page_214_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 159,
+        "csv_file name": "page_215_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 160,
+        "csv_file name": "page_215_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 161,
+        "csv_file name": "page_216_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 162,
+        "csv_file name": "page_216_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 163,
+        "csv_file name": "page_216_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 164,
+        "csv_file name": "page_217_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 165,
+        "csv_file name": "page_217_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 166,
+        "csv_file name": "page_217_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 167,
+        "csv_file name": "page_219_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 168,
+        "csv_file name": "page_220_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 169,
+        "csv_file name": "page_221_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 170,
+        "csv_file name": "page_221_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 171,
+        "csv_file name": "page_222_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 172,
+        "csv_file name": "page_222_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 173,
+        "csv_file name": "page_223_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 174,
+        "csv_file name": "page_223_table_2_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 175,
+        "csv_file name": "page_223_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 176,
+        "csv_file name": "page_224_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 177,
+        "csv_file name": "page_224_table_2_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 178,
+        "csv_file name": "page_224_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 179,
+        "csv_file name": "page_224_table_4_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 180,
+        "csv_file name": "page_225_table_1_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 181,
+        "csv_file name": "page_225_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 182,
+        "csv_file name": "page_226_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 183,
+        "csv_file name": "page_226_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 184,
+        "csv_file name": "page_226_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 185,
+        "csv_file name": "page_227_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 186,
+        "csv_file name": "page_228_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 187,
+        "csv_file name": "page_228_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 188,
+        "csv_file name": "page_228_table_3_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 189,
+        "csv_file name": "page_228_table_4_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 190,
+        "csv_file name": "page_229_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 191,
+        "csv_file name": "page_230_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 192,
+        "csv_file name": "page_230_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 193,
+        "csv_file name": "page_231_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 194,
+        "csv_file name": "page_231_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 195,
+        "csv_file name": "page_231_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 196,
+        "csv_file name": "page_231_table_4_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 197,
+        "csv_file name": "page_232_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 198,
+        "csv_file name": "page_232_table_2_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 199,
+        "csv_file name": "page_233_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 200,
+        "csv_file name": "page_233_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 201,
+        "csv_file name": "page_233_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 202,
+        "csv_file name": "page_233_table_4_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 203,
+        "csv_file name": "page_234_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 204,
+        "csv_file name": "page_234_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 205,
+        "csv_file name": "page_235_table_1_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 206,
+        "csv_file name": "page_235_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 207,
+        "csv_file name": "page_236_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 208,
+        "csv_file name": "page_236_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 209,
+        "csv_file name": "page_236_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 210,
+        "csv_file name": "page_237_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 211,
+        "csv_file name": "page_237_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 212,
+        "csv_file name": "page_239_table_1_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 213,
+        "csv_file name": "page_240_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 214,
+        "csv_file name": "page_240_table_2_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 215,
+        "csv_file name": "page_241_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 216,
+        "csv_file name": "page_242_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 217,
+        "csv_file name": "page_242_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 218,
+        "csv_file name": "page_243_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 219,
+        "csv_file name": "page_243_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 220,
+        "csv_file name": "page_243_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 221,
+        "csv_file name": "page_243_table_4_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 222,
+        "csv_file name": "page_244_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 223,
+        "csv_file name": "page_244_table_2_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 224,
+        "csv_file name": "page_244_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 225,
+        "csv_file name": "page_245_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 226,
+        "csv_file name": "page_245_table_2_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 227,
+        "csv_file name": "page_245_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 228,
+        "csv_file name": "page_245_table_4_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 229,
+        "csv_file name": "page_246_table_1_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 230,
+        "csv_file name": "page_246_table_2_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 231,
+        "csv_file name": "page_246_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 232,
+        "csv_file name": "page_247_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 233,
+        "csv_file name": "page_247_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 234,
+        "csv_file name": "page_248_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 235,
+        "csv_file name": "page_249_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 236,
+        "csv_file name": "page_251_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 237,
+        "csv_file name": "page_252_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 238,
+        "csv_file name": "page_253_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 239,
+        "csv_file name": "page_254_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 240,
+        "csv_file name": "page_254_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 241,
+        "csv_file name": "page_254_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 242,
+        "csv_file name": "page_254_table_4_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 243,
+        "csv_file name": "page_255_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 244,
+        "csv_file name": "page_255_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 245,
+        "csv_file name": "page_256_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 246,
+        "csv_file name": "page_256_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 247,
+        "csv_file name": "page_256_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 248,
+        "csv_file name": "page_257_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 249,
+        "csv_file name": "page_258_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 250,
+        "csv_file name": "page_259_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 251,
+        "csv_file name": "page_260_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 252,
+        "csv_file name": "page_267_table_1_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 253,
+        "csv_file name": "page_269_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 254,
+        "csv_file name": "page_270_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 255,
+        "csv_file name": "page_271_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 256,
+        "csv_file name": "page_272_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 257,
+        "csv_file name": "page_273_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 258,
+        "csv_file name": "page_274_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 259,
+        "csv_file name": "page_275_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 260,
+        "csv_file name": "page_276_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 261,
+        "csv_file name": "page_277_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 262,
+        "csv_file name": "page_279_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 263,
+        "csv_file name": "page_280_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 264,
+        "csv_file name": "page_283_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 265,
+        "csv_file name": "page_284_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 266,
+        "csv_file name": "page_285_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 267,
+        "csv_file name": "page_285_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 268,
+        "csv_file name": "page_286_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 269,
+        "csv_file name": "page_286_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 270,
+        "csv_file name": "page_286_table_3_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 271,
+        "csv_file name": "page_287_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 272,
+        "csv_file name": "page_287_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 273,
+        "csv_file name": "page_287_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 274,
+        "csv_file name": "page_288_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 275,
+        "csv_file name": "page_288_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 276,
+        "csv_file name": "page_289_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 277,
+        "csv_file name": "page_289_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 278,
+        "csv_file name": "page_289_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 279,
+        "csv_file name": "page_290_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 280,
+        "csv_file name": "page_291_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 281,
+        "csv_file name": "page_291_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 282,
+        "csv_file name": "page_291_table_3_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 283,
+        "csv_file name": "page_292_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 284,
+        "csv_file name": "page_292_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 285,
+        "csv_file name": "page_292_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 286,
+        "csv_file name": "page_293_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 287,
+        "csv_file name": "page_293_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 288,
+        "csv_file name": "page_293_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 289,
+        "csv_file name": "page_293_table_4_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 290,
+        "csv_file name": "page_294_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 291,
+        "csv_file name": "page_294_table_2_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 292,
+        "csv_file name": "page_294_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 293,
+        "csv_file name": "page_296_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 294,
+        "csv_file name": "page_29_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 295,
+        "csv_file name": "page_30_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 296,
+        "csv_file name": "page_34_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 297,
+        "csv_file name": "page_41_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 298,
+        "csv_file name": "page_42_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 299,
+        "csv_file name": "page_43_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 300,
+        "csv_file name": "page_44_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 301,
+        "csv_file name": "page_45_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 302,
+        "csv_file name": "page_46_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 303,
+        "csv_file name": "page_47_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 304,
+        "csv_file name": "page_50_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 305,
+        "csv_file name": "page_52_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 306,
+        "csv_file name": "page_56_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 307,
+        "csv_file name": "page_58_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 308,
+        "csv_file name": "page_59_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 309,
+        "csv_file name": "page_59_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 310,
+        "csv_file name": "page_59_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 311,
+        "csv_file name": "page_60_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 312,
+        "csv_file name": "page_60_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 313,
+        "csv_file name": "page_60_table_3_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 314,
+        "csv_file name": "page_60_table_4_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 315,
+        "csv_file name": "page_61_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 316,
+        "csv_file name": "page_61_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 317,
+        "csv_file name": "page_61_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 318,
+        "csv_file name": "page_62_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 319,
+        "csv_file name": "page_63_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 320,
+        "csv_file name": "page_66_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 321,
+        "csv_file name": "page_67_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 322,
+        "csv_file name": "page_68_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 323,
+        "csv_file name": "page_71_table_1_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 324,
+        "csv_file name": "page_72_table_1_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 325,
+        "csv_file name": "page_72_table_2_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 326,
+        "csv_file name": "page_72_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 327,
+        "csv_file name": "page_73_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 328,
+        "csv_file name": "page_73_table_2_cleaned.csv",
+        "category": "numerical"
+    },
+    {
+        "item number": 329,
+        "csv_file name": "page_78_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 330,
+        "csv_file name": "page_84_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 331,
+        "csv_file name": "page_85_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 332,
+        "csv_file name": "page_88_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 333,
+        "csv_file name": "page_88_table_2_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 334,
+        "csv_file name": "page_88_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 335,
+        "csv_file name": "page_89_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 336,
+        "csv_file name": "page_91_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 337,
+        "csv_file name": "page_91_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 338,
+        "csv_file name": "page_92_table_1_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 339,
+        "csv_file name": "page_93_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 340,
+        "csv_file name": "page_93_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 341,
+        "csv_file name": "page_94_table_1_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 342,
+        "csv_file name": "page_95_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 343,
+        "csv_file name": "page_95_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 344,
+        "csv_file name": "page_95_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 345,
+        "csv_file name": "page_96_table_1_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 346,
+        "csv_file name": "page_97_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 347,
+        "csv_file name": "page_97_table_2_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 348,
+        "csv_file name": "page_97_table_3_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 349,
+        "csv_file name": "page_98_table_1_cleaned.csv",
+        "category": "mixed"
+    },
+    {
+        "item number": 350,
+        "csv_file name": "page_98_table_2_cleaned.csv",
+        "category": "empty"
+    },
+    {
+        "item number": 351,
+        "csv_file name": "page_99_table_1_cleaned.csv",
+        "category": "text-heavy"
+    },
+    {
+        "item number": 352,
+        "csv_file name": "page_99_table_2_cleaned.csv",
+        "category": "text-heavy"
+    }
+]

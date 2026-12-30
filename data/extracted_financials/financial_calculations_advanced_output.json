@@ -1,0 +1,6276 @@
+[
+    {
+        "table_filename": "page_159_table_1_cleaned.csv",
+        "page_number": 159,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Energy intensity per rupee of turnover (Total energy consumed / revenue from operations)",
+        "extracted_values": [
+            [
+                "Unnamed: 1",
+                5.46e-07
+            ],
+            [
+                "Unnamed: 2",
+                5.12e-07
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Unnamed: 1",
+                "value_current": 5.46e-07,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 5.12e-07,
+                "percentage_change": 6.64
+            }
+        ]
+    },
+    {
+        "table_filename": "page_159_table_1_cleaned.csv",
+        "page_number": 159,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy\nconsumed / Revenue from operations adjusted for PPP)(2)",
+        "extracted_values": [
+            [
+                "Unnamed: 1",
+                1.224e-05
+            ],
+            [
+                "Unnamed: 2",
+                1.134e-05
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Unnamed: 1",
+                "value_current": 1.224e-05,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 1.134e-05,
+                "percentage_change": 7.94
+            }
+        ]
+    },
+    {
+        "table_filename": "page_15_table_1_cleaned.csv",
+        "page_number": 15,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net profit*#",
+        "extracted_values": [
+            [
+                "1,53,670",
+                26233.0
+            ],
+            [
+                "1,46,767",
+                24095.0
+            ],
+            [
+                "1,21,641",
+                22110.0
+            ],
+            [
+                "1,00,472",
+                19351.0
+            ],
+            [
+                "90,791",
+                16594.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "1,53,670",
+                "value_current": 26233.0,
+                "period_previous": "1,46,767",
+                "value_previous": 24095.0,
+                "percentage_change": 8.87
+            },
+            {
+                "period_current": "1,46,767",
+                "value_current": 24095.0,
+                "period_previous": "1,21,641",
+                "value_previous": 22110.0,
+                "percentage_change": 8.98
+            },
+            {
+                "period_current": "1,21,641",
+                "value_current": 22110.0,
+                "period_previous": "1,00,472",
+                "value_previous": 19351.0,
+                "percentage_change": 14.26
+            },
+            {
+                "period_current": "1,00,472",
+                "value_current": 19351.0,
+                "period_previous": "90,791",
+                "value_previous": 16594.0,
+                "percentage_change": 16.61
+            }
+        ]
+    },
+    {
+        "table_filename": "page_15_table_1_cleaned.csv",
+        "page_number": 15,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Basic earnings per share (in \u20b9)*",
+        "extracted_values": [
+            [
+                "1,53,670",
+                63.39
+            ],
+            [
+                "1,46,767",
+                57.63
+            ],
+            [
+                "1,21,641",
+                52.52
+            ],
+            [
+                "1,00,472",
+                45.61
+            ],
+            [
+                "90,791",
+                38.97
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "1,53,670",
+                "value_current": 63.39,
+                "period_previous": "1,46,767",
+                "value_previous": 57.63,
+                "percentage_change": 9.99
+            },
+            {
+                "period_current": "1,46,767",
+                "value_current": 57.63,
+                "period_previous": "1,21,641",
+                "value_previous": 52.52,
+                "percentage_change": 9.73
+            },
+            {
+                "period_current": "1,21,641",
+                "value_current": 52.52,
+                "period_previous": "1,00,472",
+                "value_previous": 45.61,
+                "percentage_change": 15.15
+            },
+            {
+                "period_current": "1,00,472",
+                "value_current": 45.61,
+                "period_previous": "90,791",
+                "value_previous": 38.97,
+                "percentage_change": 17.04
+            }
+        ]
+    },
+    {
+        "table_filename": "page_15_table_1_cleaned.csv",
+        "page_number": 15,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Revenues*",
+        "extracted_values": [
+            [
+                "1,53,670",
+                18562.0
+            ],
+            [
+                "1,46,767",
+                18212.0
+            ],
+            [
+                "1,21,641",
+                16311.0
+            ],
+            [
+                "1,00,472",
+                13561.0
+            ],
+            [
+                "90,791",
+                12780.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "1,53,670",
+                "value_current": 18562.0,
+                "period_previous": "1,46,767",
+                "value_previous": 18212.0,
+                "percentage_change": 1.92
+            },
+            {
+                "period_current": "1,46,767",
+                "value_current": 18212.0,
+                "period_previous": "1,21,641",
+                "value_previous": 16311.0,
+                "percentage_change": 11.65
+            },
+            {
+                "period_current": "1,21,641",
+                "value_current": 16311.0,
+                "period_previous": "1,00,472",
+                "value_previous": 13561.0,
+                "percentage_change": 20.28
+            },
+            {
+                "period_current": "1,00,472",
+                "value_current": 13561.0,
+                "period_previous": "90,791",
+                "value_previous": 12780.0,
+                "percentage_change": 6.11
+            }
+        ]
+    },
+    {
+        "table_filename": "page_15_table_1_cleaned.csv",
+        "page_number": 15,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net profit*#",
+        "extracted_values": [
+            [
+                "1,53,670",
+                3167.0
+            ],
+            [
+                "1,46,767",
+                2981.0
+            ],
+            [
+                "1,21,641",
+                2963.0
+            ],
+            [
+                "1,00,472",
+                2613.0
+            ],
+            [
+                "90,791",
+                2331.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "1,53,670",
+                "value_current": 3167.0,
+                "period_previous": "1,46,767",
+                "value_previous": 2981.0,
+                "percentage_change": 6.24
+            },
+            {
+                "period_current": "1,46,767",
+                "value_current": 2981.0,
+                "period_previous": "1,21,641",
+                "value_previous": 2963.0,
+                "percentage_change": 0.61
+            },
+            {
+                "period_current": "1,21,641",
+                "value_current": 2963.0,
+                "period_previous": "1,00,472",
+                "value_previous": 2613.0,
+                "percentage_change": 13.39
+            },
+            {
+                "period_current": "1,00,472",
+                "value_current": 2613.0,
+                "period_previous": "90,791",
+                "value_previous": 2331.0,
+                "percentage_change": 12.1
+            }
+        ]
+    },
+    {
+        "table_filename": "page_15_table_1_cleaned.csv",
+        "page_number": 15,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Basic earnings per share (in \u20b9)*",
+        "extracted_values": [
+            [
+                "1,53,670",
+                0.77
+            ],
+            [
+                "1,46,767",
+                0.71
+            ],
+            [
+                "1,21,641",
+                0.7
+            ],
+            [
+                "1,00,472",
+                0.62
+            ],
+            [
+                "90,791",
+                0.55
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "1,53,670",
+                "value_current": 0.77,
+                "period_previous": "1,46,767",
+                "value_previous": 0.71,
+                "percentage_change": 8.45
+            },
+            {
+                "period_current": "1,46,767",
+                "value_current": 0.71,
+                "period_previous": "1,21,641",
+                "value_previous": 0.7,
+                "percentage_change": 1.43
+            },
+            {
+                "period_current": "1,21,641",
+                "value_current": 0.7,
+                "period_previous": "1,00,472",
+                "value_previous": 0.62,
+                "percentage_change": 12.9
+            },
+            {
+                "period_current": "1,00,472",
+                "value_current": 0.62,
+                "period_previous": "90,791",
+                "value_previous": 0.55,
+                "percentage_change": 12.73
+            }
+        ]
+    },
+    {
+        "table_filename": "page_160_table_1_cleaned.csv",
+        "page_number": 160,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Water intensity per rupee of turnover (Total water consumption / Revenue from operations)",
+        "extracted_values": [
+            [
+                "Unnamed: 2",
+                1.47e-06
+            ],
+            [
+                "Unnamed: 5",
+                1.55e-06
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Unnamed: 2",
+                "value_current": 1.47e-06,
+                "period_previous": "Unnamed: 5",
+                "value_previous": 1.55e-06,
+                "percentage_change": -5.16
+            }
+        ]
+    },
+    {
+        "table_filename": "page_160_table_1_cleaned.csv",
+        "page_number": 160,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Water intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total water\nconsumption / Revenue from operations adjusted for PPP)",
+        "extracted_values": [
+            [
+                "Unnamed: 2",
+                3.297e-05
+            ],
+            [
+                "Unnamed: 5",
+                3.436e-05
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Unnamed: 2",
+                "value_current": 3.297e-05,
+                "period_previous": "Unnamed: 5",
+                "value_previous": 3.436e-05,
+                "percentage_change": -4.05
+            }
+        ]
+    },
+    {
+        "table_filename": "page_161_table_3_cleaned.csv",
+        "page_number": 161,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total Scope 1 and Scope 2 emissions per\nrupee of turnover (Total Scope 1 and\nScope 2 GHG emissions / Revenue from",
+        "extracted_values": [
+            [
+                "7,150",
+                4.1e-08
+            ],
+            [
+                "8,593",
+                4.8e-08
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "7,150",
+                "value_current": 4.1e-08,
+                "period_previous": "8,593",
+                "value_previous": 4.8e-08,
+                "percentage_change": -14.58
+            }
+        ]
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Right-of-use assets",
+        "extracted_values": [
+            [
+                "Note",
+                2.3
+            ],
+            [
+                "As at March 31,",
+                3303.0
+            ],
+            [
+                "Unnamed: 3",
+                3561.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other intangible assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                0.0
+            ],
+            [
+                "Unnamed: 3",
+                3.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial assets",
+        "extracted_values": [
+            [
+                "Note",
+                2.7
+            ],
+            [
+                "As at March 31,",
+                1756.0
+            ],
+            [
+                "Unnamed: 3",
+                1341.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Deferred tax assets (net)",
+        "extracted_values": [
+            [
+                "Note",
+                2.17
+            ],
+            [
+                "As at March 31,",
+                0.0
+            ],
+            [
+                "Unnamed: 3",
+                779.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax assets (net)",
+        "extracted_values": [
+            [
+                "Note",
+                2.17
+            ],
+            [
+                "As at March 31,",
+                2583.0
+            ],
+            [
+                "Unnamed: 3",
+                5916.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Note",
+                "value_current": 2.17,
+                "period_previous": "As at March 31,",
+                "value_previous": 2583.0,
+                "percentage_change": -99.92
+            },
+            {
+                "period_current": "As at March 31,",
+                "value_current": 2583.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 5916.0,
+                "percentage_change": -56.34
+            }
+        ]
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other non-current assets",
+        "extracted_values": [
+            [
+                "Note",
+                2.1
+            ],
+            [
+                "As at March 31,",
+                1669.0
+            ],
+            [
+                "Unnamed: 3",
+                1788.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total non-current assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                43998.0
+            ],
+            [
+                "Unnamed: 3",
+                49255.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Cash and cash equivalents",
+        "extracted_values": [
+            [
+                "Note",
+                2.9
+            ],
+            [
+                "As at March 31,",
+                8191.0
+            ],
+            [
+                "Unnamed: 3",
+                6534.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial assets",
+        "extracted_values": [
+            [
+                "Note",
+                2.7
+            ],
+            [
+                "As at March 31,",
+                10129.0
+            ],
+            [
+                "Unnamed: 3",
+                9088.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax assets (net)",
+        "extracted_values": [
+            [
+                "Note",
+                2.17
+            ],
+            [
+                "As at March 31,",
+                6329.0
+            ],
+            [
+                "Unnamed: 3",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Note",
+                "value_current": 2.17,
+                "period_previous": "As at March 31,",
+                "value_previous": 6329.0,
+                "percentage_change": -99.97
+            },
+            {
+                "period_current": "As at March 31,",
+                "value_current": 6329.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 0.0,
+                "percentage_change": null
+            }
+        ]
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other current assets",
+        "extracted_values": [
+            [
+                "Note",
+                2.1
+            ],
+            [
+                "As at March 31,",
+                9636.0
+            ],
+            [
+                "Unnamed: 3",
+                10920.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total current assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                70952.0
+            ],
+            [
+                "Unnamed: 3",
+                52082.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_190_table_1_cleaned.csv",
+        "page_number": 190,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                114950.0
+            ],
+            [
+                "Unnamed: 3",
+                101337.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_191_table_1_cleaned.csv",
+        "page_number": 191,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Lease liabilities",
+        "extracted_values": [
+            [
+                "Unnamed: 1",
+                2.3
+            ],
+            [
+                "2024",
+                3088.0
+            ],
+            [
+                "2023",
+                3553.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_191_table_1_cleaned.csv",
+        "page_number": 191,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial liabilities",
+        "extracted_values": [
+            [
+                "Unnamed: 1",
+                2.13
+            ],
+            [
+                "2024",
+                1941.0
+            ],
+            [
+                "2023",
+                1317.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_191_table_1_cleaned.csv",
+        "page_number": 191,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Deferred tax liabilities (net)",
+        "extracted_values": [
+            [
+                "Unnamed: 1",
+                2.17
+            ],
+            [
+                "2024",
+                1509.0
+            ],
+            [
+                "2023",
+                866.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_191_table_1_cleaned.csv",
+        "page_number": 191,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other non-current liabilities",
+        "extracted_values": [
+            [
+                "Unnamed: 1",
+                2.15
+            ],
+            [
+                "2024",
+                150.0
+            ],
+            [
+                "2023",
+                414.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_191_table_1_cleaned.csv",
+        "page_number": 191,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total non-current liabilities",
+        "extracted_values": [
+            [
+                "2024",
+                6688.0
+            ],
+            [
+                "2023",
+                6150.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_191_table_1_cleaned.csv",
+        "page_number": 191,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Lease liabilities",
+        "extracted_values": [
+            [
+                "Unnamed: 1",
+                2.3
+            ],
+            [
+                "2024",
+                678.0
+            ],
+            [
+                "2023",
+                713.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_191_table_1_cleaned.csv",
+        "page_number": 191,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial liabilities",
+        "extracted_values": [
+            [
+                "Unnamed: 1",
+                2.13
+            ],
+            [
+                "2024",
+                11808.0
+            ],
+            [
+                "2023",
+                12697.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_191_table_1_cleaned.csv",
+        "page_number": 191,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other current liabilities",
+        "extracted_values": [
+            [
+                "Unnamed: 1",
+                2.15
+            ],
+            [
+                "2024",
+                7681.0
+            ],
+            [
+                "2023",
+                7609.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_191_table_1_cleaned.csv",
+        "page_number": 191,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax liabilities (net)",
+        "extracted_values": [
+            [
+                "2024",
+                2962.0
+            ],
+            [
+                "2023",
+                2834.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 2962.0,
+                "period_previous": "2023",
+                "value_previous": 2834.0,
+                "percentage_change": 4.52
+            }
+        ]
+    },
+    {
+        "table_filename": "page_191_table_1_cleaned.csv",
+        "page_number": 191,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total current liabilities",
+        "extracted_values": [
+            [
+                "2024",
+                27086.0
+            ],
+            [
+                "2023",
+                27442.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_191_table_1_cleaned.csv",
+        "page_number": 191,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total equity and liabilities",
+        "extracted_values": [
+            [
+                "2024",
+                114950.0
+            ],
+            [
+                "2023",
+                101337.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Profit for the year",
+        "extracted_values": [
+            [
+                "Year ended",
+                27234.0
+            ],
+            [
+                "March 31,",
+                23268.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": 27234.0,
+                "period_previous": "March 31,",
+                "value_previous": 23268.0,
+                "percentage_change": 17.04
+            }
+        ]
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax expense",
+        "extracted_values": [
+            [
+                "Note",
+                2.17
+            ],
+            [
+                "Year ended",
+                8719.0
+            ],
+            [
+                "March 31,",
+                8375.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Note",
+                "value_current": 2.17,
+                "period_previous": "Year ended",
+                "value_previous": 8719.0,
+                "percentage_change": -99.98
+            },
+            {
+                "period_current": "Year ended",
+                "value_current": 8719.0,
+                "period_previous": "March 31,",
+                "value_previous": 8375.0,
+                "percentage_change": 4.11
+            }
+        ]
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Impairment loss recognized / (reversed) under expected credit loss model",
+        "extracted_values": [
+            [
+                "Year ended",
+                130.0
+            ],
+            [
+                "March 31,",
+                183.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest and dividend income",
+        "extracted_values": [
+            [
+                "Note",
+                2.19
+            ],
+            [
+                "Year ended",
+                -4670.0
+            ],
+            [
+                "March 31,",
+                -3028.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Note",
+                "value_current": 2.19,
+                "period_previous": "Year ended",
+                "value_previous": -4670.0,
+                "percentage_change": 100.05
+            },
+            {
+                "period_current": "Year ended",
+                "value_current": -4670.0,
+                "period_previous": "March 31,",
+                "value_previous": -3028.0,
+                "percentage_change": -54.23
+            }
+        ]
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Stock compensation expense",
+        "extracted_values": [
+            [
+                "Note",
+                2.12
+            ],
+            [
+                "Year ended",
+                575.0
+            ],
+            [
+                "March 31,",
+                460.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Note",
+                "value_current": 2.12,
+                "period_previous": "Year ended",
+                "value_previous": 575.0,
+                "percentage_change": -99.63
+            },
+            {
+                "period_current": "Year ended",
+                "value_current": 575.0,
+                "period_previous": "March 31,",
+                "value_previous": 460.0,
+                "percentage_change": 25.0
+            }
+        ]
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Exchange differences on translation of assets and liabilities, net",
+        "extracted_values": [
+            [
+                "Year ended",
+                63.0
+            ],
+            [
+                "March 31,",
+                -116.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest receivable on income tax refund",
+        "extracted_values": [
+            [
+                "Year ended",
+                -1934.0
+            ],
+            [
+                "March 31,",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": -1934.0,
+                "period_previous": "March 31,",
+                "value_previous": 0.0,
+                "percentage_change": null
+            }
+        ]
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Trade receivables and unbilled revenue",
+        "extracted_values": [
+            [
+                "Year ended",
+                -2933.0
+            ],
+            [
+                "March 31,",
+                -5065.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": -2933.0,
+                "period_previous": "March 31,",
+                "value_previous": -5065.0,
+                "percentage_change": 42.09
+            }
+        ]
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Loans, other financial assets and other assets",
+        "extracted_values": [
+            [
+                "Year ended",
+                -1645.0
+            ],
+            [
+                "March 31,",
+                -2171.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial liabilities, other liabilities and provisions",
+        "extracted_values": [
+            [
+                "Year ended",
+                -117.0
+            ],
+            [
+                "March 31,",
+                2248.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Cash generated from operations",
+        "extracted_values": [
+            [
+                "Year ended",
+                29022.0
+            ],
+            [
+                "March 31,",
+                26976.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income taxes paid",
+        "extracted_values": [
+            [
+                "Year ended",
+                -8235.0
+            ],
+            [
+                "March 31,",
+                -7807.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": -8235.0,
+                "period_previous": "March 31,",
+                "value_previous": -7807.0,
+                "percentage_change": -5.48
+            }
+        ]
+    },
+    {
+        "table_filename": "page_200_table_1_cleaned.csv",
+        "page_number": 200,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net cash generated by operating activities",
+        "extracted_values": [
+            [
+                "Year ended",
+                20787.0
+            ],
+            [
+                "March 31,",
+                19169.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_205_table_3_cleaned.csv",
+        "page_number": 205,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Aggregate depreciation charged\non above assets",
+        "extracted_values": [
+            [
+                "Year ended March 31,",
+                26.0
+            ],
+            [
+                "Unnamed: 2",
+                13.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_209_table_1_cleaned.csv",
+        "page_number": 209,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Current lease liabilities",
+        "extracted_values": [
+            [
+                "As at March",
+                678.0
+            ],
+            [
+                "31,",
+                713.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_209_table_1_cleaned.csv",
+        "page_number": 209,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Non-current lease liabilities",
+        "extracted_values": [
+            [
+                "As at March",
+                3088.0
+            ],
+            [
+                "31,",
+                3553.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_209_table_2_cleaned.csv",
+        "page_number": 209,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Payment of lease liabilities",
+        "extracted_values": [
+            [
+                "As at March",
+                -852.0
+            ],
+            [
+                "31,",
+                -706.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_209_table_4_cleaned.csv",
+        "page_number": 209,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest income accrued during\nthe period",
+        "extracted_values": [
+            [
+                "As at March",
+                0.0
+            ],
+            [
+                "31,",
+                13.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 0.0,
+                "period_previous": "31,",
+                "value_previous": 13.0,
+                "percentage_change": -100.0
+            }
+        ]
+    },
+    {
+        "table_filename": "page_214_table_1_cleaned.csv",
+        "page_number": 214,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Liquid mutual fund units \u2013 carried at fair value\nthrough profit or loss",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                1913.0
+            ],
+            [
+                "Unnamed: 3",
+                260.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 1913.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 260.0,
+                "percentage_change": 635.77
+            }
+        ]
+    },
+    {
+        "table_filename": "page_214_table_1_cleaned.csv",
+        "page_number": 214,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Target maturity fund units \u2013 carried at fair value\nthrough profit or loss",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                431.0
+            ],
+            [
+                "Unnamed: 3",
+                402.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 431.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 402.0,
+                "percentage_change": 7.21
+            }
+        ]
+    },
+    {
+        "table_filename": "page_214_table_1_cleaned.csv",
+        "page_number": 214,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Non-convertible debentures \u2013 carried at fair value\nthrough other comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                3954.0
+            ],
+            [
+                "Unnamed: 3",
+                3366.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 3954.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 3366.0,
+                "percentage_change": 17.47
+            }
+        ]
+    },
+    {
+        "table_filename": "page_214_table_1_cleaned.csv",
+        "page_number": 214,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Government securities \u2013 carried at fair value through\nother comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                6893.0
+            ],
+            [
+                "Unnamed: 3",
+                6856.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 6893.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 6856.0,
+                "percentage_change": 0.54
+            }
+        ]
+    },
+    {
+        "table_filename": "page_214_table_1_cleaned.csv",
+        "page_number": 214,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Commercial papers \u2013 carried at fair value through\nother comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                4507.0
+            ],
+            [
+                "Unnamed: 3",
+                420.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 4507.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 420.0,
+                "percentage_change": 973.1
+            }
+        ]
+    },
+    {
+        "table_filename": "page_214_table_1_cleaned.csv",
+        "page_number": 214,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Certificates of deposit \u2013 carried at fair value through\nother comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                2945.0
+            ],
+            [
+                "Unnamed: 3",
+                2765.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 2945.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 2765.0,
+                "percentage_change": 6.51
+            }
+        ]
+    },
+    {
+        "table_filename": "page_214_table_1_cleaned.csv",
+        "page_number": 214,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Quoted equity securities \u2013 carried at fair value through\nother comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                113.0
+            ],
+            [
+                "Unnamed: 3",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 113.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 0.0,
+                "percentage_change": null
+            }
+        ]
+    },
+    {
+        "table_filename": "page_214_table_1_cleaned.csv",
+        "page_number": 214,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Unquoted equity and preference securities \u2013 carried at\nfair value through other comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                93.0
+            ],
+            [
+                "Unnamed: 3",
+                196.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 93.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 196.0,
+                "percentage_change": -52.55
+            }
+        ]
+    },
+    {
+        "table_filename": "page_214_table_1_cleaned.csv",
+        "page_number": 214,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Others \u2013 carried at fair value through profit or loss",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                84.0
+            ],
+            [
+                "Unnamed: 3",
+                82.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 84.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 82.0,
+                "percentage_change": 2.44
+            }
+        ]
+    },
+    {
+        "table_filename": "page_216_table_2_cleaned.csv",
+        "page_number": 216,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Unbilled revenues (1)(5)#",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                1366.0
+            ],
+            [
+                "Unnamed: 2",
+                686.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 1366.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 686.0,
+                "percentage_change": 99.13
+            }
+        ]
+    },
+    {
+        "table_filename": "page_216_table_2_cleaned.csv",
+        "page_number": 216,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Unbilled revenues (1)(5)#\nInterest accrued but not due (1)",
+        "extracted_values": [
+            [
+                "2,052",
+                25575.0
+            ],
+            [
+                "1,051",
+                21202.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2,052",
+                "value_current": 25575.0,
+                "period_previous": "1,051",
+                "value_previous": 21202.0,
+                "percentage_change": 20.63
+            }
+        ]
+    },
+    {
+        "table_filename": "page_216_table_2_cleaned.csv",
+        "page_number": 216,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net investment in sublease of\nright-of-use asset (1)",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                0.0
+            ],
+            [
+                "Unnamed: 2",
+                48.0
+            ],
+            [
+                "2,052",
+                25152.0
+            ],
+            [
+                "1,051",
+                20773.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_216_table_2_cleaned.csv",
+        "page_number": 216,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total current other financial assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                10129.0
+            ],
+            [
+                "Unnamed: 2",
+                9088.0
+            ],
+            [
+                "2,052",
+                157.0
+            ],
+            [
+                "1,051",
+                106.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_216_table_2_cleaned.csv",
+        "page_number": 216,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total other financial assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                11885.0
+            ],
+            [
+                "Unnamed: 2",
+                10429.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_216_table_2_cleaned.csv",
+        "page_number": 216,
+        "source_report": "infosys-annual-report",
+        "metric_label": "(1) Financial assets carried at amortized",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                11804.0
+            ],
+            [
+                "Unnamed: 2",
+                10350.0
+            ],
+            [
+                "2,052",
+                157.0
+            ],
+            [
+                "1,051",
+                106.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_216_table_2_cleaned.csv",
+        "page_number": 216,
+        "source_report": "infosys-annual-report",
+        "metric_label": "(2) Financial assets carried at fair value",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                23.0
+            ],
+            [
+                "Unnamed: 2",
+                32.0
+            ],
+            [
+                "2,052",
+                0.0
+            ],
+            [
+                "1,051",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_216_table_2_cleaned.csv",
+        "page_number": 216,
+        "source_report": "infosys-annual-report",
+        "metric_label": "through other comprehensive income",
+        "extracted_values": [
+            [
+                "2,052",
+                25152.0
+            ],
+            [
+                "1,051",
+                20773.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2,052",
+                "value_current": 25152.0,
+                "period_previous": "1,051",
+                "value_previous": 20773.0,
+                "percentage_change": 21.08
+            }
+        ]
+    },
+    {
+        "table_filename": "page_216_table_2_cleaned.csv",
+        "page_number": 216,
+        "source_report": "infosys-annual-report",
+        "metric_label": "(3) Financial assets carried at fair value",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                58.0
+            ],
+            [
+                "Unnamed: 2",
+                47.0
+            ],
+            [
+                "(4)",
+                -1.0
+            ],
+            [
+                "2,052",
+                259.0
+            ],
+            [
+                "1,051",
+                611.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_216_table_2_cleaned.csv",
+        "page_number": 216,
+        "source_report": "infosys-annual-report",
+        "metric_label": "through profit or loss",
+        "extracted_values": [
+            [
+                "(4)",
+                -2.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_216_table_3_cleaned.csv",
+        "page_number": 216,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Less: Allowance for credit loss",
+        "extracted_values": [
+            [
+                "Total",
+                580.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_217_table_1_cleaned.csv",
+        "page_number": 217,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Cash on hand",
+        "extracted_values": [
+            [
+                "Unnamed: 3",
+                0.0
+            ],
+            [
+                "31,",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_217_table_1_cleaned.csv",
+        "page_number": 217,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total cash and cash equivalents",
+        "extracted_values": [
+            [
+                "As at March",
+                8191.0
+            ],
+            [
+                "31,",
+                6534.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_217_table_2_cleaned.csv",
+        "page_number": 217,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Prepaid expenses",
+        "extracted_values": [
+            [
+                "As at March",
+                68.0
+            ],
+            [
+                "31,",
+                63.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 68.0,
+                "period_previous": "31,",
+                "value_previous": 63.0,
+                "percentage_change": 7.94
+            }
+        ]
+    },
+    {
+        "table_filename": "page_217_table_2_cleaned.csv",
+        "page_number": 217,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Defined benefit plan assets",
+        "extracted_values": [
+            [
+                "As at March",
+                9.0
+            ],
+            [
+                "31,",
+                9.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_217_table_2_cleaned.csv",
+        "page_number": 217,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Unbilled revenues(2)",
+        "extracted_values": [
+            [
+                "As at March",
+                58.0
+            ],
+            [
+                "31,",
+                167.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 58.0,
+                "period_previous": "31,",
+                "value_previous": 167.0,
+                "percentage_change": -65.27
+            }
+        ]
+    },
+    {
+        "table_filename": "page_217_table_2_cleaned.csv",
+        "page_number": 217,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total non-current other assets",
+        "extracted_values": [
+            [
+                "As at March",
+                1669.0
+            ],
+            [
+                "31,",
+                1788.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_217_table_2_cleaned.csv",
+        "page_number": 217,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Prepaid expenses (1)",
+        "extracted_values": [
+            [
+                "As at March",
+                1886.0
+            ],
+            [
+                "31,",
+                1705.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 1886.0,
+                "period_previous": "31,",
+                "value_previous": 1705.0,
+                "percentage_change": 10.62
+            }
+        ]
+    },
+    {
+        "table_filename": "page_217_table_2_cleaned.csv",
+        "page_number": 217,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Unbilled revenues(2)",
+        "extracted_values": [
+            [
+                "As at March",
+                4397.0
+            ],
+            [
+                "31,",
+                6365.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 4397.0,
+                "period_previous": "31,",
+                "value_previous": 6365.0,
+                "percentage_change": -30.92
+            }
+        ]
+    },
+    {
+        "table_filename": "page_219_table_1_cleaned.csv",
+        "page_number": 219,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Cash and cash equivalents\n(Refer to Note 2.9)",
+        "extracted_values": [
+            [
+                "Amortized",
+                8191.0
+            ],
+            [
+                "Financial",
+                0.0
+            ],
+            [
+                "assets /",
+                0.0
+            ],
+            [
+                "Financial.1",
+                0.0
+            ],
+            [
+                "assets /.1",
+                0.0
+            ],
+            [
+                "Total",
+                8191.0
+            ],
+            [
+                "Total fair",
+                8191.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_219_table_1_cleaned.csv",
+        "page_number": 219,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial assets (Refer to Note 2.7) (3)",
+        "extracted_values": [
+            [
+                "Amortized",
+                11804.0
+            ],
+            [
+                "Financial",
+                0.0
+            ],
+            [
+                "assets /",
+                58.0
+            ],
+            [
+                "Financial.1",
+                0.0
+            ],
+            [
+                "assets /.1",
+                23.0
+            ],
+            [
+                "Total",
+                11885.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_219_table_1_cleaned.csv",
+        "page_number": 219,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Lease liabilities (Refer to Note 2.3)",
+        "extracted_values": [
+            [
+                "Amortized",
+                3766.0
+            ],
+            [
+                "Financial",
+                0.0
+            ],
+            [
+                "assets /",
+                0.0
+            ],
+            [
+                "Financial.1",
+                0.0
+            ],
+            [
+                "assets /.1",
+                0.0
+            ],
+            [
+                "Total",
+                3766.0
+            ],
+            [
+                "Total fair",
+                3766.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_219_table_1_cleaned.csv",
+        "page_number": 219,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial liabilities (Refer to Note 2.13)",
+        "extracted_values": [
+            [
+                "Amortized",
+                11569.0
+            ],
+            [
+                "Financial",
+                0.0
+            ],
+            [
+                "assets /",
+                20.0
+            ],
+            [
+                "Financial.1",
+                0.0
+            ],
+            [
+                "assets /.1",
+                1.0
+            ],
+            [
+                "Total",
+                11590.0
+            ],
+            [
+                "Total fair",
+                11590.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_220_table_1_cleaned.csv",
+        "page_number": 220,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Cash and cash equivalents (Refer to Note 2.9)",
+        "extracted_values": [
+            [
+                "Amortized",
+                6534.0
+            ],
+            [
+                "Financial assets / liabilities",
+                0.0
+            ],
+            [
+                "Unnamed: 4",
+                0.0
+            ],
+            [
+                "Financial",
+                0.0
+            ],
+            [
+                "assets /",
+                0.0
+            ],
+            [
+                "Total",
+                6534.0
+            ],
+            [
+                "Total fair",
+                6534.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_220_table_1_cleaned.csv",
+        "page_number": 220,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial assets (Refer to Note 2.7)(3)",
+        "extracted_values": [
+            [
+                "Amortized",
+                10350.0
+            ],
+            [
+                "Financial assets / liabilities",
+                0.0
+            ],
+            [
+                "Unnamed: 4",
+                47.0
+            ],
+            [
+                "Financial",
+                0.0
+            ],
+            [
+                "assets /",
+                32.0
+            ],
+            [
+                "Total",
+                10429.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_220_table_1_cleaned.csv",
+        "page_number": 220,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Lease liabilities (Refer to Note 2.3)",
+        "extracted_values": [
+            [
+                "Amortized",
+                4266.0
+            ],
+            [
+                "Financial assets / liabilities",
+                0.0
+            ],
+            [
+                "Unnamed: 4",
+                0.0
+            ],
+            [
+                "Financial",
+                0.0
+            ],
+            [
+                "assets /",
+                0.0
+            ],
+            [
+                "Total",
+                4266.0
+            ],
+            [
+                "Total fair",
+                4266.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_220_table_1_cleaned.csv",
+        "page_number": 220,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial liabilities (Refer to Note 2.13)",
+        "extracted_values": [
+            [
+                "Amortized",
+                11989.0
+            ],
+            [
+                "Financial assets / liabilities",
+                0.0
+            ],
+            [
+                "Unnamed: 4",
+                42.0
+            ],
+            [
+                "Financial",
+                0.0
+            ],
+            [
+                "assets /",
+                14.0
+            ],
+            [
+                "Total",
+                12045.0
+            ],
+            [
+                "Total fair",
+                12045.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_221_table_1_cleaned.csv",
+        "page_number": 221,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Derivative financial instruments \u2013 loss on outstanding foreign exchange forward and\noption contracts (Refer to Note 2.13)",
+        "extracted_values": [
+            [
+                "As at",
+                21.0
+            ],
+            [
+                "Fair value measurement at end of the",
+                0.0
+            ],
+            [
+                "Unnamed: 3",
+                21.0
+            ],
+            [
+                "Unnamed: 4",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_222_table_2_cleaned.csv",
+        "page_number": 222,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net financial assets",
+        "extracted_values": [
+            [
+                "US Dollar",
+                23447.0
+            ],
+            [
+                "Euro",
+                6929.0
+            ],
+            [
+                "United",
+                1940.0
+            ],
+            [
+                "Australian",
+                1463.0
+            ],
+            [
+                "Other",
+                2575.0
+            ],
+            [
+                "Total",
+                36354.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_222_table_2_cleaned.csv",
+        "page_number": 222,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net financial liabilities",
+        "extracted_values": [
+            [
+                "US Dollar",
+                -9918.0
+            ],
+            [
+                "Euro",
+                -1911.0
+            ],
+            [
+                "United",
+                -663.0
+            ],
+            [
+                "Australian",
+                -798.0
+            ],
+            [
+                "Other",
+                -1112.0
+            ],
+            [
+                "Total",
+                -14402.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_223_table_1_cleaned.csv",
+        "page_number": 223,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net financial assets",
+        "extracted_values": [
+            [
+                "US Dollar",
+                18436.0
+            ],
+            [
+                "Euro",
+                5442.0
+            ],
+            [
+                "United",
+                1612.0
+            ],
+            [
+                "Australian",
+                1765.0
+            ],
+            [
+                "Other",
+                2278.0
+            ],
+            [
+                "Total",
+                29533.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_223_table_1_cleaned.csv",
+        "page_number": 223,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net financial liabilities",
+        "extracted_values": [
+            [
+                "US Dollar",
+                -10017.0
+            ],
+            [
+                "Euro",
+                -1898.0
+            ],
+            [
+                "United",
+                -682.0
+            ],
+            [
+                "Australian",
+                -926.0
+            ],
+            [
+                "Other",
+                -1082.0
+            ],
+            [
+                "Total",
+                -14605.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_224_table_3_cleaned.csv",
+        "page_number": 224,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Gain / (Loss) recognized in other\ncomprehensive income during the",
+        "extracted_values": [
+            [
+                "Year ended",
+                8.0
+            ],
+            [
+                "March 31,",
+                90.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": 8.0,
+                "period_previous": "March 31,",
+                "value_previous": 90.0,
+                "percentage_change": -91.11
+            }
+        ]
+    },
+    {
+        "table_filename": "page_224_table_3_cleaned.csv",
+        "page_number": 224,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Amount reclassified to profit and\nloss during the year",
+        "extracted_values": [
+            [
+                "Year ended",
+                7.0
+            ],
+            [
+                "March 31,",
+                -99.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": 7.0,
+                "period_previous": "March 31,",
+                "value_previous": -99.0,
+                "percentage_change": 107.07
+            }
+        ]
+    },
+    {
+        "table_filename": "page_225_table_1_cleaned.csv",
+        "page_number": 225,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Revenue from top five customers",
+        "extracted_values": [
+            [
+                "Year ended March 31,",
+                11.6
+            ],
+            [
+                "Unnamed: 2",
+                11.3
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended March 31,",
+                "value_current": 11.6,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 11.3,
+                "percentage_change": 2.65
+            }
+        ]
+    },
+    {
+        "table_filename": "page_225_table_1_cleaned.csv",
+        "page_number": 225,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Revenue from top ten customers",
+        "extracted_values": [
+            [
+                "Year ended March 31,",
+                18.9
+            ],
+            [
+                "Unnamed: 2",
+                19.6
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended March 31,",
+                "value_current": 18.9,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 19.6,
+                "percentage_change": -3.57
+            }
+        ]
+    },
+    {
+        "table_filename": "page_225_table_2_cleaned.csv",
+        "page_number": 225,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Impairment loss recognized /\n(reversed), net",
+        "extracted_values": [
+            [
+                "Year ended",
+                108.0
+            ],
+            [
+                "March 31,",
+                139.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_226_table_1_cleaned.csv",
+        "page_number": 226,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial liabilities on an undiscounted basis\n(Refer to Note 2.13)",
+        "extracted_values": [
+            [
+                "Less than 1",
+                9697.0
+            ],
+            [
+                "1-2 years",
+                1240.0
+            ],
+            [
+                "2-4 years",
+                567.0
+            ],
+            [
+                "4-7 years",
+                67.0
+            ],
+            [
+                "Total",
+                11571.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_226_table_2_cleaned.csv",
+        "page_number": 226,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial liabilities on an undiscounted basis\n(Refer to Note 2.13)",
+        "extracted_values": [
+            [
+                "Less than 1",
+                10752.0
+            ],
+            [
+                "1-2 years",
+                965.0
+            ],
+            [
+                "2-4 years",
+                264.0
+            ],
+            [
+                "4-7 years",
+                13.0
+            ],
+            [
+                "Total",
+                11994.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_230_table_1_cleaned.csv",
+        "page_number": 230,
+        "source_report": "infosys-annual-report",
+        "metric_label": "(1) Cash-settled stock compensation\nexpense included in the above",
+        "extracted_values": [
+            [
+                "Year ended\n2024",
+                5.0
+            ],
+            [
+                "March 31,\n2023",
+                1.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended\n2024",
+                "value_current": 5.0,
+                "period_previous": "March 31,\n2023",
+                "value_previous": 1.0,
+                "percentage_change": 400.0
+            }
+        ]
+    },
+    {
+        "table_filename": "page_235_table_1_cleaned.csv",
+        "page_number": 235,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax expense",
+        "extracted_values": [
+            [
+                "As at March",
+                8719.0
+            ],
+            [
+                "31,",
+                8375.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 8719.0,
+                "period_previous": "31,",
+                "value_previous": 8375.0,
+                "percentage_change": 4.11
+            }
+        ]
+    },
+    {
+        "table_filename": "page_235_table_2_cleaned.csv",
+        "page_number": 235,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Profit before income taxes",
+        "extracted_values": [
+            [
+                "As at March",
+                35953.0
+            ],
+            [
+                "31,",
+                31643.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 35953.0,
+                "period_previous": "31,",
+                "value_previous": 31643.0,
+                "percentage_change": 13.62
+            }
+        ]
+    },
+    {
+        "table_filename": "page_235_table_2_cleaned.csv",
+        "page_number": 235,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Computed expected tax expense",
+        "extracted_values": [
+            [
+                "As at March",
+                12564.0
+            ],
+            [
+                "31,",
+                11057.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 12564.0,
+                "period_previous": "31,",
+                "value_previous": 11057.0,
+                "percentage_change": 13.63
+            }
+        ]
+    },
+    {
+        "table_filename": "page_235_table_2_cleaned.csv",
+        "page_number": 235,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Tax effect due to non-taxable\nincome for Indian tax purposes",
+        "extracted_values": [
+            [
+                "As at March",
+                -3009.0
+            ],
+            [
+                "31,",
+                -2916.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": -3009.0,
+                "period_previous": "31,",
+                "value_previous": -2916.0,
+                "percentage_change": -3.19
+            }
+        ]
+    },
+    {
+        "table_filename": "page_235_table_2_cleaned.csv",
+        "page_number": 235,
+        "source_report": "infosys-annual-report",
+        "metric_label": "income",
+        "extracted_values": [
+            [
+                "As at March",
+                -1086.0
+            ],
+            [
+                "31,",
+                -563.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": -1086.0,
+                "period_previous": "31,",
+                "value_previous": -563.0,
+                "percentage_change": -92.9
+            }
+        ]
+    },
+    {
+        "table_filename": "page_235_table_2_cleaned.csv",
+        "page_number": 235,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Effect of non-deductible expenses",
+        "extracted_values": [
+            [
+                "As at March",
+                135.0
+            ],
+            [
+                "31,",
+                144.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 135.0,
+                "period_previous": "31,",
+                "value_previous": 144.0,
+                "percentage_change": -6.25
+            }
+        ]
+    },
+    {
+        "table_filename": "page_235_table_2_cleaned.csv",
+        "page_number": 235,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax expense",
+        "extracted_values": [
+            [
+                "As at March",
+                8719.0
+            ],
+            [
+                "31,",
+                8375.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 8719.0,
+                "period_previous": "31,",
+                "value_previous": 8375.0,
+                "percentage_change": 4.11
+            }
+        ]
+    },
+    {
+        "table_filename": "page_236_table_1_cleaned.csv",
+        "page_number": 236,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax assets",
+        "extracted_values": [
+            [
+                "2024",
+                8912.0
+            ],
+            [
+                "2023",
+                5916.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 8912.0,
+                "period_previous": "2023",
+                "value_previous": 5916.0,
+                "percentage_change": 50.64
+            }
+        ]
+    },
+    {
+        "table_filename": "page_236_table_1_cleaned.csv",
+        "page_number": 236,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Current income tax liabilities",
+        "extracted_values": [
+            [
+                "2024",
+                2962.0
+            ],
+            [
+                "2023",
+                2834.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 2962.0,
+                "period_previous": "2023",
+                "value_previous": 2834.0,
+                "percentage_change": 4.52
+            }
+        ]
+    },
+    {
+        "table_filename": "page_236_table_1_cleaned.csv",
+        "page_number": 236,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net current income tax assets / (liabilities) at the end",
+        "extracted_values": [
+            [
+                "2024",
+                5950.0
+            ],
+            [
+                "2023",
+                3082.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 5950.0,
+                "period_previous": "2023",
+                "value_previous": 3082.0,
+                "percentage_change": 93.06
+            }
+        ]
+    },
+    {
+        "table_filename": "page_236_table_2_cleaned.csv",
+        "page_number": 236,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net current income tax assets / (liabilities) at the beginning",
+        "extracted_values": [
+            [
+                "As at March",
+                3082.0
+            ],
+            [
+                "31,",
+                3406.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 3082.0,
+                "period_previous": "31,",
+                "value_previous": 3406.0,
+                "percentage_change": -9.51
+            }
+        ]
+    },
+    {
+        "table_filename": "page_236_table_2_cleaned.csv",
+        "page_number": 236,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax paid",
+        "extracted_values": [
+            [
+                "As at March",
+                8235.0
+            ],
+            [
+                "31,",
+                7807.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 8235.0,
+                "period_previous": "31,",
+                "value_previous": 7807.0,
+                "percentage_change": 5.48
+            }
+        ]
+    },
+    {
+        "table_filename": "page_236_table_2_cleaned.csv",
+        "page_number": 236,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest on income tax refund",
+        "extracted_values": [
+            [
+                "As at March",
+                1934.0
+            ],
+            [
+                "31,",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 1934.0,
+                "period_previous": "31,",
+                "value_previous": 0.0,
+                "percentage_change": null
+            }
+        ]
+    },
+    {
+        "table_filename": "page_236_table_2_cleaned.csv",
+        "page_number": 236,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Current income tax expense",
+        "extracted_values": [
+            [
+                "As at March",
+                -7306.0
+            ],
+            [
+                "31,",
+                -8167.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": -7306.0,
+                "period_previous": "31,",
+                "value_previous": -8167.0,
+                "percentage_change": 10.54
+            }
+        ]
+    },
+    {
+        "table_filename": "page_236_table_2_cleaned.csv",
+        "page_number": 236,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax benefit arising on exercise of stock options",
+        "extracted_values": [
+            [
+                "As at March",
+                3.0
+            ],
+            [
+                "31,",
+                51.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 3.0,
+                "period_previous": "31,",
+                "value_previous": 51.0,
+                "percentage_change": -94.12
+            }
+        ]
+    },
+    {
+        "table_filename": "page_236_table_2_cleaned.csv",
+        "page_number": 236,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax on other comprehensive income",
+        "extracted_values": [
+            [
+                "As at March",
+                2.0
+            ],
+            [
+                "31,",
+                -22.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 2.0,
+                "period_previous": "31,",
+                "value_previous": -22.0,
+                "percentage_change": 109.09
+            }
+        ]
+    },
+    {
+        "table_filename": "page_236_table_2_cleaned.csv",
+        "page_number": 236,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Tax impact on buyback expenses",
+        "extracted_values": [
+            [
+                "As at March",
+                0.0
+            ],
+            [
+                "31,",
+                9.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 0.0,
+                "period_previous": "31,",
+                "value_previous": 9.0,
+                "percentage_change": -100.0
+            }
+        ]
+    },
+    {
+        "table_filename": "page_236_table_2_cleaned.csv",
+        "page_number": 236,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net current income tax assets / (liabilities) at the end",
+        "extracted_values": [
+            [
+                "As at March",
+                5950.0
+            ],
+            [
+                "31,",
+                3082.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 5950.0,
+                "period_previous": "31,",
+                "value_previous": 3082.0,
+                "percentage_change": 93.06
+            }
+        ]
+    },
+    {
+        "table_filename": "page_237_table_1_cleaned.csv",
+        "page_number": 237,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Lease liabilities",
+        "extracted_values": [
+            [
+                "Carrying\nvalue as of",
+                163.0
+            ],
+            [
+                "Changes\nthrough",
+                36.0
+            ],
+            [
+                "Changes\nthrough OCI",
+                0.0
+            ],
+            [
+                "Impact on\naccount of",
+                0.0
+            ],
+            [
+                "Translation\ndifference",
+                0.0
+            ],
+            [
+                "Carrying value\nas of March",
+                199.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_237_table_1_cleaned.csv",
+        "page_number": 237,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Credits related to branch profits",
+        "extracted_values": [
+            [
+                "Carrying\nvalue as of",
+                676.0
+            ],
+            [
+                "Changes\nthrough",
+                -13.0
+            ],
+            [
+                "Changes\nthrough OCI",
+                0.0
+            ],
+            [
+                "Impact on\naccount of",
+                0.0
+            ],
+            [
+                "Translation\ndifference",
+                55.0
+            ],
+            [
+                "Carrying value\nas of March",
+                718.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Carrying\nvalue as of",
+                "value_current": 676.0,
+                "period_previous": "Changes\nthrough",
+                "value_previous": -13.0,
+                "percentage_change": 5300.0
+            },
+            {
+                "period_current": "Changes\nthrough",
+                "value_current": -13.0,
+                "period_previous": "Changes\nthrough OCI",
+                "value_previous": 0.0,
+                "percentage_change": null
+            },
+            {
+                "period_current": "Changes\nthrough OCI",
+                "value_current": 0.0,
+                "period_previous": "Impact on\naccount of",
+                "value_previous": 0.0,
+                "percentage_change": null
+            },
+            {
+                "period_current": "Impact on\naccount of",
+                "value_current": 0.0,
+                "period_previous": "Translation\ndifference",
+                "value_previous": 55.0,
+                "percentage_change": -100.0
+            },
+            {
+                "period_current": "Translation\ndifference",
+                "value_current": 55.0,
+                "period_previous": "Carrying value\nas of March",
+                "value_previous": 718.0,
+                "percentage_change": -92.34
+            }
+        ]
+    },
+    {
+        "table_filename": "page_237_table_1_cleaned.csv",
+        "page_number": 237,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Branch profit tax",
+        "extracted_values": [
+            [
+                "Carrying\nvalue as of",
+                -834.0
+            ],
+            [
+                "Changes\nthrough",
+                35.0
+            ],
+            [
+                "Changes\nthrough OCI",
+                0.0
+            ],
+            [
+                "Impact on\naccount of",
+                0.0
+            ],
+            [
+                "Translation\ndifference",
+                -67.0
+            ],
+            [
+                "Carrying value\nas of March",
+                -866.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Carrying\nvalue as of",
+                "value_current": -834.0,
+                "period_previous": "Changes\nthrough",
+                "value_previous": 35.0,
+                "percentage_change": -2482.86
+            },
+            {
+                "period_current": "Changes\nthrough",
+                "value_current": 35.0,
+                "period_previous": "Changes\nthrough OCI",
+                "value_previous": 0.0,
+                "percentage_change": null
+            },
+            {
+                "period_current": "Changes\nthrough OCI",
+                "value_current": 0.0,
+                "period_previous": "Impact on\naccount of",
+                "value_previous": 0.0,
+                "percentage_change": null
+            },
+            {
+                "period_current": "Impact on\naccount of",
+                "value_current": 0.0,
+                "period_previous": "Translation\ndifference",
+                "value_previous": -67.0,
+                "percentage_change": 100.0
+            },
+            {
+                "period_current": "Translation\ndifference",
+                "value_current": -67.0,
+                "period_previous": "Carrying value\nas of March",
+                "value_previous": -866.0,
+                "percentage_change": 92.26
+            }
+        ]
+    },
+    {
+        "table_filename": "page_237_table_1_cleaned.csv",
+        "page_number": 237,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total deferred income tax assets / (liabilities)",
+        "extracted_values": [
+            [
+                "Carrying\nvalue as of",
+                129.0
+            ],
+            [
+                "Changes\nthrough",
+                -208.0
+            ],
+            [
+                "Changes\nthrough OCI",
+                2.0
+            ],
+            [
+                "Impact on\naccount of",
+                2.0
+            ],
+            [
+                "Translation\ndifference",
+                -12.0
+            ],
+            [
+                "Carrying value\nas of March",
+                -87.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Carrying\nvalue as of",
+                "value_current": 129.0,
+                "period_previous": "Changes\nthrough",
+                "value_previous": -208.0,
+                "percentage_change": 162.02
+            },
+            {
+                "period_current": "Changes\nthrough",
+                "value_current": -208.0,
+                "period_previous": "Changes\nthrough OCI",
+                "value_previous": 2.0,
+                "percentage_change": -10500.0
+            },
+            {
+                "period_current": "Changes\nthrough OCI",
+                "value_current": 2.0,
+                "period_previous": "Impact on\naccount of",
+                "value_previous": 2.0,
+                "percentage_change": 0.0
+            },
+            {
+                "period_current": "Impact on\naccount of",
+                "value_current": 2.0,
+                "period_previous": "Translation\ndifference",
+                "value_previous": -12.0,
+                "percentage_change": 116.67
+            },
+            {
+                "period_current": "Translation\ndifference",
+                "value_current": -12.0,
+                "period_previous": "Carrying value\nas of March",
+                "value_previous": -87.0,
+                "percentage_change": 86.21
+            }
+        ]
+    },
+    {
+        "table_filename": "page_237_table_2_cleaned.csv",
+        "page_number": 237,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Deferred income tax assets after\nset off",
+        "extracted_values": [
+            [
+                "As at March",
+                0.0
+            ],
+            [
+                "31,",
+                779.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": 0.0,
+                "period_previous": "31,",
+                "value_previous": 779.0,
+                "percentage_change": -100.0
+            }
+        ]
+    },
+    {
+        "table_filename": "page_237_table_2_cleaned.csv",
+        "page_number": 237,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Deferred income tax liabilities after\nset off",
+        "extracted_values": [
+            [
+                "As at March",
+                -1509.0
+            ],
+            [
+                "31,",
+                -866.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March",
+                "value_current": -1509.0,
+                "period_previous": "31,",
+                "value_previous": -866.0,
+                "percentage_change": -74.25
+            }
+        ]
+    },
+    {
+        "table_filename": "page_239_table_1_cleaned.csv",
+        "page_number": 239,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Revenue from software services",
+        "extracted_values": [
+            [
+                "Year ended",
+                128637.0
+            ],
+            [
+                "March 31,",
+                123755.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": 128637.0,
+                "period_previous": "March 31,",
+                "value_previous": 123755.0,
+                "percentage_change": 3.94
+            }
+        ]
+    },
+    {
+        "table_filename": "page_239_table_1_cleaned.csv",
+        "page_number": 239,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Revenue from products and\nplatforms",
+        "extracted_values": [
+            [
+                "Year ended",
+                296.0
+            ],
+            [
+                "March 31,",
+                259.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": 296.0,
+                "period_previous": "March 31,",
+                "value_previous": 259.0,
+                "percentage_change": 14.29
+            }
+        ]
+    },
+    {
+        "table_filename": "page_239_table_1_cleaned.csv",
+        "page_number": 239,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total revenue from operations",
+        "extracted_values": [
+            [
+                "Year ended",
+                128933.0
+            ],
+            [
+                "March 31,",
+                124014.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": 128933.0,
+                "period_previous": "March 31,",
+                "value_previous": 124014.0,
+                "percentage_change": 3.97
+            }
+        ]
+    },
+    {
+        "table_filename": "page_240_table_1_cleaned.csv",
+        "page_number": 240,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income on investments carried\nat fair value through other\ncomprehensive income",
+        "extracted_values": [
+            [
+                "Year ended",
+                0.0
+            ],
+            [
+                "March 31,",
+                1.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": 0.0,
+                "period_previous": "March 31,",
+                "value_previous": 1.0,
+                "percentage_change": -100.0
+            }
+        ]
+    },
+    {
+        "table_filename": "page_240_table_1_cleaned.csv",
+        "page_number": 240,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Gain / (Loss) on liquid mutual\nfunds and other investments",
+        "extracted_values": [
+            [
+                "Year ended",
+                224.0
+            ],
+            [
+                "March 31,",
+                142.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_240_table_1_cleaned.csv",
+        "page_number": 240,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest on income tax refund",
+        "extracted_values": [
+            [
+                "Year ended",
+                1936.0
+            ],
+            [
+                "March 31,",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": 1936.0,
+                "period_previous": "March 31,",
+                "value_previous": 0.0,
+                "percentage_change": null
+            }
+        ]
+    },
+    {
+        "table_filename": "page_240_table_1_cleaned.csv",
+        "page_number": 240,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Exchange gains / (losses) on\ntranslation of other assets and\nliabilities",
+        "extracted_values": [
+            [
+                "Year ended",
+                214.0
+            ],
+            [
+                "March 31,",
+                960.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_240_table_1_cleaned.csv",
+        "page_number": 240,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Miscellaneous income, net",
+        "extracted_values": [
+            [
+                "Year ended",
+                262.0
+            ],
+            [
+                "March 31,",
+                259.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": 262.0,
+                "period_previous": "March 31,",
+                "value_previous": 259.0,
+                "percentage_change": 1.16
+            }
+        ]
+    },
+    {
+        "table_filename": "page_240_table_1_cleaned.csv",
+        "page_number": 240,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total other income",
+        "extracted_values": [
+            [
+                "Year ended",
+                7417.0
+            ],
+            [
+                "March 31,",
+                3859.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": 7417.0,
+                "period_previous": "March 31,",
+                "value_previous": 3859.0,
+                "percentage_change": 92.2
+            }
+        ]
+    },
+    {
+        "table_filename": "page_241_table_1_cleaned.csv",
+        "page_number": 241,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Impairment loss recognized /\n(reversed) under expected credit\nloss model",
+        "extracted_values": [
+            [
+                "2024",
+                130.0
+            ],
+            [
+                "2023",
+                183.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_242_table_1_cleaned.csv",
+        "page_number": 242,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest expense",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                104.0
+            ],
+            [
+                "Unnamed: 2",
+                88.0
+            ],
+            [
+                "As at March 31,.1",
+                11.0
+            ],
+            [
+                "Unnamed: 4",
+                3.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 104.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 88.0,
+                "percentage_change": 18.18
+            },
+            {
+                "period_current": "Unnamed: 2",
+                "value_current": 88.0,
+                "period_previous": "As at March 31,.1",
+                "value_previous": 11.0,
+                "percentage_change": 700.0
+            },
+            {
+                "period_current": "As at March 31,.1",
+                "value_current": 11.0,
+                "period_previous": "Unnamed: 4",
+                "value_previous": 3.0,
+                "percentage_change": 266.67
+            }
+        ]
+    },
+    {
+        "table_filename": "page_242_table_1_cleaned.csv",
+        "page_number": 242,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Remeasurements \u2013 Actuarial (gains) / losses",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                22.0
+            ],
+            [
+                "Unnamed: 2",
+                -65.0
+            ],
+            [
+                "As at March 31,.1",
+                18.0
+            ],
+            [
+                "Unnamed: 4",
+                -76.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_242_table_1_cleaned.csv",
+        "page_number": 242,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Fair value of plan assets at the beginning",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                1516.0
+            ],
+            [
+                "Unnamed: 2",
+                1477.0
+            ],
+            [
+                "As at March 31,.1",
+                537.0
+            ],
+            [
+                "Unnamed: 4",
+                534.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_242_table_1_cleaned.csv",
+        "page_number": 242,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest income",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                110.0
+            ],
+            [
+                "Unnamed: 2",
+                91.0
+            ],
+            [
+                "As at March 31,.1",
+                10.0
+            ],
+            [
+                "Unnamed: 4",
+                2.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 110.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 91.0,
+                "percentage_change": 20.88
+            },
+            {
+                "period_current": "Unnamed: 2",
+                "value_current": 91.0,
+                "period_previous": "As at March 31,.1",
+                "value_previous": 10.0,
+                "percentage_change": 810.0
+            },
+            {
+                "period_current": "As at March 31,.1",
+                "value_current": 10.0,
+                "period_previous": "Unnamed: 4",
+                "value_previous": 2.0,
+                "percentage_change": 400.0
+            }
+        ]
+    },
+    {
+        "table_filename": "page_242_table_1_cleaned.csv",
+        "page_number": 242,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Remeasurements \u2013 Return on plan assets excluding amounts\nincluded in interest income",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                15.0
+            ],
+            [
+                "Unnamed: 2",
+                20.0
+            ],
+            [
+                "As at March 31,.1",
+                11.0
+            ],
+            [
+                "Unnamed: 4",
+                -46.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 15.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 20.0,
+                "percentage_change": -25.0
+            },
+            {
+                "period_current": "Unnamed: 2",
+                "value_current": 20.0,
+                "period_previous": "As at March 31,.1",
+                "value_previous": 11.0,
+                "percentage_change": 81.82
+            },
+            {
+                "period_current": "As at March 31,.1",
+                "value_current": 11.0,
+                "period_previous": "Unnamed: 4",
+                "value_previous": -46.0,
+                "percentage_change": 123.91
+            }
+        ]
+    },
+    {
+        "table_filename": "page_242_table_1_cleaned.csv",
+        "page_number": 242,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Fair value of plan assets at the end",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                1817.0
+            ],
+            [
+                "Unnamed: 2",
+                1516.0
+            ],
+            [
+                "As at March 31,.1",
+                650.0
+            ],
+            [
+                "Unnamed: 4",
+                537.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_242_table_1_cleaned.csv",
+        "page_number": 242,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Defined benefit plan asset (Refer to Note 2.10)",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                9.0
+            ],
+            [
+                "Unnamed: 2",
+                9.0
+            ],
+            [
+                "As at March 31,.1",
+                0.0
+            ],
+            [
+                "Unnamed: 4",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_242_table_1_cleaned.csv",
+        "page_number": 242,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Defined benefit plan liability",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                -22.0
+            ],
+            [
+                "Unnamed: 2",
+                -17.0
+            ],
+            [
+                "As at March 31,.1",
+                -36.0
+            ],
+            [
+                "Unnamed: 4",
+                -54.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_242_table_2_cleaned.csv",
+        "page_number": 242,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net interest on the net defined benefit liability / asset",
+        "extracted_values": [
+            [
+                "Year ended March 31,",
+                -6.0
+            ],
+            [
+                "Unnamed: 2",
+                -3.0
+            ],
+            [
+                "Year ended March 31,.1",
+                1.0
+            ],
+            [
+                "Unnamed: 4",
+                1.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_243_table_1_cleaned.csv",
+        "page_number": 243,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Actuarial (gains) / losses",
+        "extracted_values": [
+            [
+                "Year ended March 31,",
+                22.0
+            ],
+            [
+                "Unnamed: 2",
+                -65.0
+            ],
+            [
+                "Year ended March 31,.1",
+                18.0
+            ],
+            [
+                "Unnamed: 4",
+                -76.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_243_table_1_cleaned.csv",
+        "page_number": 243,
+        "source_report": "infosys-annual-report",
+        "metric_label": "(Return) / loss on plan assets excluding amounts included in the net\ninterest on the net defined benefit liability / (asset)",
+        "extracted_values": [
+            [
+                "Year ended March 31,",
+                -15.0
+            ],
+            [
+                "Unnamed: 2",
+                -20.0
+            ],
+            [
+                "Year ended March 31,.1",
+                -11.0
+            ],
+            [
+                "Unnamed: 4",
+                46.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_243_table_2_cleaned.csv",
+        "page_number": 243,
+        "source_report": "infosys-annual-report",
+        "metric_label": "(Gain) / loss from change in demographic assumptions",
+        "extracted_values": [
+            [
+                "Year ended March 31,",
+                0.0
+            ],
+            [
+                "Unnamed: 2",
+                0.0
+            ],
+            [
+                "Year ended March 31,.1",
+                0.0
+            ],
+            [
+                "Unnamed: 4",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_243_table_2_cleaned.csv",
+        "page_number": 243,
+        "source_report": "infosys-annual-report",
+        "metric_label": "(Gain) / loss from change in financial assumptions",
+        "extracted_values": [
+            [
+                "Year ended March 31,",
+                9.0
+            ],
+            [
+                "Unnamed: 2",
+                -54.0
+            ],
+            [
+                "Year ended March 31,.1",
+                16.0
+            ],
+            [
+                "Unnamed: 4",
+                -82.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_243_table_2_cleaned.csv",
+        "page_number": 243,
+        "source_report": "infosys-annual-report",
+        "metric_label": "(Gain) / loss from change in experience assumptions",
+        "extracted_values": [
+            [
+                "Year ended March 31,",
+                13.0
+            ],
+            [
+                "Unnamed: 2",
+                -11.0
+            ],
+            [
+                "Year ended March 31,.1",
+                2.0
+            ],
+            [
+                "Unnamed: 4",
+                6.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_244_table_2_cleaned.csv",
+        "page_number": 244,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Cash and cash equivalents",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                1.0
+            ],
+            [
+                "Unnamed: 2",
+                1.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_245_table_1_cleaned.csv",
+        "page_number": 245,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest expense",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                764.0
+            ],
+            [
+                "Unnamed: 2",
+                625.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 764.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 625.0,
+                "percentage_change": 22.24
+            }
+        ]
+    },
+    {
+        "table_filename": "page_245_table_1_cleaned.csv",
+        "page_number": 245,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Actuarial (gains) / loss",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                96.0
+            ],
+            [
+                "Unnamed: 2",
+                -82.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_245_table_1_cleaned.csv",
+        "page_number": 245,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Fair value of plan assets at the\nbeginning",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                10184.0
+            ],
+            [
+                "Unnamed: 2",
+                9058.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_245_table_1_cleaned.csv",
+        "page_number": 245,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest income",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                740.0
+            ],
+            [
+                "Unnamed: 2",
+                609.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 740.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 609.0,
+                "percentage_change": 21.51
+            }
+        ]
+    },
+    {
+        "table_filename": "page_245_table_1_cleaned.csv",
+        "page_number": 245,
+        "source_report": "infosys-annual-report",
+        "metric_label": "interest income",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                234.0
+            ],
+            [
+                "Unnamed: 2",
+                -186.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 234.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": -186.0,
+                "percentage_change": 225.81
+            }
+        ]
+    },
+    {
+        "table_filename": "page_245_table_1_cleaned.csv",
+        "page_number": 245,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Fair value of plan assets at the end",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                11812.0
+            ],
+            [
+                "Unnamed: 2",
+                10184.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_245_table_1_cleaned.csv",
+        "page_number": 245,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net liability",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                -67.0
+            ],
+            [
+                "Unnamed: 2",
+                -343.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_245_table_2_cleaned.csv",
+        "page_number": 245,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net interest on the net defined\nbenefit liability / asset",
+        "extracted_values": [
+            [
+                "Year ended",
+                24.0
+            ],
+            [
+                "March 31,",
+                16.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_245_table_3_cleaned.csv",
+        "page_number": 245,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Actuarial (gains) / losses",
+        "extracted_values": [
+            [
+                "Year ended",
+                96.0
+            ],
+            [
+                "March 31,",
+                -82.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_245_table_3_cleaned.csv",
+        "page_number": 245,
+        "source_report": "infosys-annual-report",
+        "metric_label": "(Return) / loss on plan assets\nexcluding amounts included in\nthe net interest on the net defined\nbenefit liability / (asset)",
+        "extracted_values": [
+            [
+                "Year ended",
+                -234.0
+            ],
+            [
+                "March 31,",
+                186.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Revenue from operations",
+        "extracted_values": [
+            [
+                "Unnamed: 1",
+                2.18
+            ],
+            [
+                "2024",
+                128933.0
+            ],
+            [
+                "2023",
+                124014.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Unnamed: 1",
+                "value_current": 2.18,
+                "period_previous": "2024",
+                "value_previous": 128933.0,
+                "percentage_change": -100.0
+            },
+            {
+                "period_current": "2024",
+                "value_current": 128933.0,
+                "period_previous": "2023",
+                "value_previous": 124014.0,
+                "percentage_change": 3.97
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Gross profit",
+        "extracted_values": [
+            [
+                "2024",
+                39901.0
+            ],
+            [
+                "2023",
+                38252.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 39901.0,
+                "period_previous": "2023",
+                "value_previous": 38252.0,
+                "percentage_change": 4.31
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Selling and marketing expenses",
+        "extracted_values": [
+            [
+                "2024",
+                5668.0
+            ],
+            [
+                "2023",
+                5018.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 5668.0,
+                "period_previous": "2023",
+                "value_previous": 5018.0,
+                "percentage_change": 12.95
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "General and administration expenses",
+        "extracted_values": [
+            [
+                "2024",
+                5420.0
+            ],
+            [
+                "2023",
+                5293.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 5420.0,
+                "period_previous": "2023",
+                "value_previous": 5293.0,
+                "percentage_change": 2.4
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total operating expenses",
+        "extracted_values": [
+            [
+                "2024",
+                11088.0
+            ],
+            [
+                "2023",
+                10311.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 11088.0,
+                "period_previous": "2023",
+                "value_previous": 10311.0,
+                "percentage_change": 7.54
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Operating profit",
+        "extracted_values": [
+            [
+                "2024",
+                28813.0
+            ],
+            [
+                "2023",
+                27941.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 28813.0,
+                "period_previous": "2023",
+                "value_previous": 27941.0,
+                "percentage_change": 3.12
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest expense",
+        "extracted_values": [
+            [
+                "2024",
+                277.0
+            ],
+            [
+                "2023",
+                157.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 277.0,
+                "period_previous": "2023",
+                "value_previous": 157.0,
+                "percentage_change": 76.43
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other income, net",
+        "extracted_values": [
+            [
+                "Unnamed: 1",
+                2.19
+            ],
+            [
+                "2024",
+                7417.0
+            ],
+            [
+                "2023",
+                3859.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Unnamed: 1",
+                "value_current": 2.19,
+                "period_previous": "2024",
+                "value_previous": 7417.0,
+                "percentage_change": -99.97
+            },
+            {
+                "period_current": "2024",
+                "value_current": 7417.0,
+                "period_previous": "2023",
+                "value_previous": 3859.0,
+                "percentage_change": 92.2
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Profit before tax",
+        "extracted_values": [
+            [
+                "2024",
+                35953.0
+            ],
+            [
+                "2023",
+                31643.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 35953.0,
+                "period_previous": "2023",
+                "value_previous": 31643.0,
+                "percentage_change": 13.62
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Profit for the year",
+        "extracted_values": [
+            [
+                "2024",
+                27234.0
+            ],
+            [
+                "2023",
+                23268.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 27234.0,
+                "period_previous": "2023",
+                "value_previous": 23268.0,
+                "percentage_change": 17.04
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Remeasurement of the net defined benefit liability / asset, net",
+        "extracted_values": [
+            [
+                "2024",
+                128.0
+            ],
+            [
+                "2023",
+                -19.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Equity instruments through other comprehensive income, net",
+        "extracted_values": [
+            [
+                "2024",
+                19.0
+            ],
+            [
+                "2023",
+                -6.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 19.0,
+                "period_previous": "2023",
+                "value_previous": -6.0,
+                "percentage_change": 416.67
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Fair value changes on derivatives designated as cash flow hedge, net",
+        "extracted_values": [
+            [
+                "2024",
+                11.0
+            ],
+            [
+                "2023",
+                -7.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total other comprehensive income / (loss), net of tax",
+        "extracted_values": [
+            [
+                "2024",
+                287.0
+            ],
+            [
+                "2023",
+                -268.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 287.0,
+                "period_previous": "2023",
+                "value_previous": -268.0,
+                "percentage_change": 207.09
+            }
+        ]
+    },
+    {
+        "table_filename": "page_259_table_1_cleaned.csv",
+        "page_number": 259,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total comprehensive income for the year",
+        "extracted_values": [
+            [
+                "2024",
+                27521.0
+            ],
+            [
+                "2023",
+                23000.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 27521.0,
+                "period_previous": "2023",
+                "value_previous": 23000.0,
+                "percentage_change": 19.66
+            }
+        ]
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Profit for the year",
+        "extracted_values": [
+            [
+                "Year ended",
+                26248.0
+            ],
+            [
+                "March 31,",
+                24108.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": 26248.0,
+                "period_previous": "March 31,",
+                "value_previous": 24108.0,
+                "percentage_change": 8.88
+            }
+        ]
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax expense",
+        "extracted_values": [
+            [
+                "Note",
+                2.17
+            ],
+            [
+                "Year ended",
+                9740.0
+            ],
+            [
+                "March 31,",
+                9214.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Note",
+                "value_current": 2.17,
+                "period_previous": "Year ended",
+                "value_previous": 9740.0,
+                "percentage_change": -99.98
+            },
+            {
+                "period_current": "Year ended",
+                "value_current": 9740.0,
+                "period_previous": "March 31,",
+                "value_previous": 9214.0,
+                "percentage_change": 5.71
+            }
+        ]
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest and dividend income",
+        "extracted_values": [
+            [
+                "Note",
+                2.19
+            ],
+            [
+                "Year ended",
+                -2067.0
+            ],
+            [
+                "March 31,",
+                -1817.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Note",
+                "value_current": 2.19,
+                "period_previous": "Year ended",
+                "value_previous": -2067.0,
+                "percentage_change": 100.11
+            },
+            {
+                "period_current": "Year ended",
+                "value_current": -2067.0,
+                "period_previous": "March 31,",
+                "value_previous": -1817.0,
+                "percentage_change": -13.76
+            }
+        ]
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Impairment loss recognized / (reversed) under expected credit loss model",
+        "extracted_values": [
+            [
+                "Year ended",
+                121.0
+            ],
+            [
+                "March 31,",
+                283.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Exchange differences on translation of assets and liabilities, net",
+        "extracted_values": [
+            [
+                "Year ended",
+                76.0
+            ],
+            [
+                "March 31,",
+                161.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Stock compensation expense",
+        "extracted_values": [
+            [
+                "Note",
+                2.12
+            ],
+            [
+                "Year ended",
+                652.0
+            ],
+            [
+                "March 31,",
+                519.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Note",
+                "value_current": 2.12,
+                "period_previous": "Year ended",
+                "value_previous": 652.0,
+                "percentage_change": -99.67
+            },
+            {
+                "period_current": "Year ended",
+                "value_current": 652.0,
+                "period_previous": "March 31,",
+                "value_previous": 519.0,
+                "percentage_change": 25.63
+            }
+        ]
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Interest receivable on income tax refund",
+        "extracted_values": [
+            [
+                "Year ended",
+                -1934.0
+            ],
+            [
+                "March 31,",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": -1934.0,
+                "period_previous": "March 31,",
+                "value_previous": 0.0,
+                "percentage_change": null
+            }
+        ]
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Trade receivables and unbilled revenue",
+        "extracted_values": [
+            [
+                "Year ended",
+                -2667.0
+            ],
+            [
+                "March 31,",
+                -7076.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": -2667.0,
+                "period_previous": "March 31,",
+                "value_previous": -7076.0,
+                "percentage_change": 62.31
+            }
+        ]
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Loans, other financial assets and other assets",
+        "extracted_values": [
+            [
+                "Year ended",
+                -1172.0
+            ],
+            [
+                "March 31,",
+                -3108.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial liabilities, other liabilities and provisions",
+        "extracted_values": [
+            [
+                "Year ended",
+                -1334.0
+            ],
+            [
+                "March 31,",
+                4119.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Cash generated from operations",
+        "extracted_values": [
+            [
+                "Year ended",
+                34441.0
+            ],
+            [
+                "March 31,",
+                31261.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income taxes paid",
+        "extracted_values": [
+            [
+                "Year ended",
+                -9231.0
+            ],
+            [
+                "March 31,",
+                -8794.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Year ended",
+                "value_current": -9231.0,
+                "period_previous": "March 31,",
+                "value_previous": -8794.0,
+                "percentage_change": -4.97
+            }
+        ]
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net cash generated by operating activities",
+        "extracted_values": [
+            [
+                "Year ended",
+                25210.0
+            ],
+            [
+                "March 31,",
+                22467.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_279_table_1_cleaned.csv",
+        "page_number": 279,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Payment towards acquisition of business, net of cash acquired",
+        "extracted_values": [
+            [
+                "Year ended",
+                0.0
+            ],
+            [
+                "March 31,",
+                -910.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_283_table_1_cleaned.csv",
+        "page_number": 283,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net assets(1)",
+        "extracted_values": [
+            [
+                "Acquiree's",
+                103.0
+            ],
+            [
+                "Fair value",
+                0.0
+            ],
+            [
+                "Purchase",
+                103.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_283_table_1_cleaned.csv",
+        "page_number": 283,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Deferred tax\nliabilities on\nintangible assets",
+        "extracted_values": [
+            [
+                "Acquiree's",
+                0.0
+            ],
+            [
+                "Fair value",
+                -80.0
+            ],
+            [
+                "Purchase",
+                -80.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_288_table_2_cleaned.csv",
+        "page_number": 288,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Amortization expense",
+        "extracted_values": [
+            [
+                "Customer-",
+                -194.0
+            ],
+            [
+                "Software-",
+                -75.0
+            ],
+            [
+                "Intellectual",
+                0.0
+            ],
+            [
+                "Brand or",
+                -38.0
+            ],
+            [
+                "Others*",
+                -125.0
+            ],
+            [
+                "Total",
+                -432.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Customer-",
+                "value_current": -194.0,
+                "period_previous": "Software-",
+                "value_previous": -75.0,
+                "percentage_change": -158.67
+            },
+            {
+                "period_current": "Software-",
+                "value_current": -75.0,
+                "period_previous": "Intellectual",
+                "value_previous": 0.0,
+                "percentage_change": null
+            },
+            {
+                "period_current": "Intellectual",
+                "value_current": 0.0,
+                "period_previous": "Brand or",
+                "value_previous": -38.0,
+                "percentage_change": 100.0
+            },
+            {
+                "period_current": "Brand or",
+                "value_current": -38.0,
+                "period_previous": "Others*",
+                "value_previous": -125.0,
+                "percentage_change": 69.6
+            },
+            {
+                "period_current": "Others*",
+                "value_current": -125.0,
+                "period_previous": "Total",
+                "value_previous": -432.0,
+                "percentage_change": 71.06
+            }
+        ]
+    },
+    {
+        "table_filename": "page_289_table_2_cleaned.csv",
+        "page_number": 289,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Amortization expense",
+        "extracted_values": [
+            [
+                "Customer-",
+                -236.0
+            ],
+            [
+                "Software-",
+                -84.0
+            ],
+            [
+                "Intellectual",
+                0.0
+            ],
+            [
+                "Brand or",
+                -45.0
+            ],
+            [
+                "Others*",
+                -119.0
+            ],
+            [
+                "Total",
+                -484.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Customer-",
+                "value_current": -236.0,
+                "period_previous": "Software-",
+                "value_previous": -84.0,
+                "percentage_change": -180.95
+            },
+            {
+                "period_current": "Software-",
+                "value_current": -84.0,
+                "period_previous": "Intellectual",
+                "value_previous": 0.0,
+                "percentage_change": null
+            },
+            {
+                "period_current": "Intellectual",
+                "value_current": 0.0,
+                "period_previous": "Brand or",
+                "value_previous": -45.0,
+                "percentage_change": 100.0
+            },
+            {
+                "period_current": "Brand or",
+                "value_current": -45.0,
+                "period_previous": "Others*",
+                "value_previous": -119.0,
+                "percentage_change": 62.18
+            },
+            {
+                "period_current": "Others*",
+                "value_current": -119.0,
+                "period_previous": "Total",
+                "value_previous": -484.0,
+                "percentage_change": 75.41
+            }
+        ]
+    },
+    {
+        "table_filename": "page_290_table_1_cleaned.csv",
+        "page_number": 290,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Investments carried at fair value through other comprehensive income",
+        "extracted_values": [
+            [
+                "2024",
+                19620.0
+            ],
+            [
+                "2023",
+                16012.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 19620.0,
+                "period_previous": "2023",
+                "value_previous": 16012.0,
+                "percentage_change": 22.53
+            }
+        ]
+    },
+    {
+        "table_filename": "page_290_table_1_cleaned.csv",
+        "page_number": 290,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Investments carried at fair value through profit or loss",
+        "extracted_values": [
+            [
+                "2024",
+                3244.0
+            ],
+            [
+                "2023",
+                1546.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 3244.0,
+                "period_previous": "2023",
+                "value_previous": 1546.0,
+                "percentage_change": 109.83
+            }
+        ]
+    },
+    {
+        "table_filename": "page_291_table_2_cleaned.csv",
+        "page_number": 291,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Liquid mutual fund units \u2013 carried at fair value through\nprofit or loss",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                2615.0
+            ],
+            [
+                "Unnamed: 3",
+                975.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 2615.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 975.0,
+                "percentage_change": 168.21
+            }
+        ]
+    },
+    {
+        "table_filename": "page_291_table_2_cleaned.csv",
+        "page_number": 291,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Target maturity fund units \u2013 carried at fair value\nthrough profit or loss",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                431.0
+            ],
+            [
+                "Unnamed: 3",
+                402.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 431.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 402.0,
+                "percentage_change": 7.21
+            }
+        ]
+    },
+    {
+        "table_filename": "page_291_table_2_cleaned.csv",
+        "page_number": 291,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Non-convertible debentures \u2013 carried at fair value\nthrough other comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                4179.0
+            ],
+            [
+                "Unnamed: 3",
+                3868.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 4179.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 3868.0,
+                "percentage_change": 8.04
+            }
+        ]
+    },
+    {
+        "table_filename": "page_291_table_2_cleaned.csv",
+        "page_number": 291,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Government securities \u2013 carried at fair value through\nother comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                7362.0
+            ],
+            [
+                "Unnamed: 3",
+                7632.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 7362.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 7632.0,
+                "percentage_change": -3.54
+            }
+        ]
+    },
+    {
+        "table_filename": "page_291_table_2_cleaned.csv",
+        "page_number": 291,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Commercial papers \u2013 carried at fair value through\nother comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                4830.0
+            ],
+            [
+                "Unnamed: 3",
+                742.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 4830.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 742.0,
+                "percentage_change": 550.94
+            }
+        ]
+    },
+    {
+        "table_filename": "page_291_table_2_cleaned.csv",
+        "page_number": 291,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Certificates of deposit \u2013 carried at fair value through\nother comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                3043.0
+            ],
+            [
+                "Unnamed: 3",
+                3574.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 3043.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 3574.0,
+                "percentage_change": -14.86
+            }
+        ]
+    },
+    {
+        "table_filename": "page_291_table_2_cleaned.csv",
+        "page_number": 291,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Quoted equity securities \u2013 carried at fair value through\nother comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                113.0
+            ],
+            [
+                "Unnamed: 3",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 113.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 0.0,
+                "percentage_change": null
+            }
+        ]
+    },
+    {
+        "table_filename": "page_291_table_2_cleaned.csv",
+        "page_number": 291,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Unquoted equity and preference securities \u2013 carried at\nfair value through other comprehensive income",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                93.0
+            ],
+            [
+                "Unnamed: 3",
+                196.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 93.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 196.0,
+                "percentage_change": -52.55
+            }
+        ]
+    },
+    {
+        "table_filename": "page_291_table_2_cleaned.csv",
+        "page_number": 291,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Others \u2013 carried at fair value through profit or loss",
+        "extracted_values": [
+            [
+                "Fair value as at March 31,",
+                198.0
+            ],
+            [
+                "Unnamed: 3",
+                169.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "Fair value as at March 31,",
+                "value_current": 198.0,
+                "period_previous": "Unnamed: 3",
+                "value_previous": 169.0,
+                "percentage_change": 17.16
+            }
+        ]
+    },
+    {
+        "table_filename": "page_293_table_2_cleaned.csv",
+        "page_number": 293,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Less: Allowance for expected\ncredit loss",
+        "extracted_values": [
+            [
+                "As at March",
+                520.0
+            ],
+            [
+                "31,",
+                541.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_293_table_4_cleaned.csv",
+        "page_number": 293,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Less: Allowance for credit loss",
+        "extracted_values": [
+            [
+                "Unnamed: 6",
+                716.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_294_table_1_cleaned.csv",
+        "page_number": 294,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Cash on hand",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                0.0
+            ],
+            [
+                "Unnamed: 2",
+                0.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_294_table_1_cleaned.csv",
+        "page_number": 294,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total cash and cash equivalents",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                14786.0
+            ],
+            [
+                "Unnamed: 2",
+                12173.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_294_table_2_cleaned.csv",
+        "page_number": 294,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Unbilled revenues #",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                103.0
+            ],
+            [
+                "Unnamed: 2",
+                264.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 103.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 264.0,
+                "percentage_change": -60.98
+            }
+        ]
+    },
+    {
+        "table_filename": "page_294_table_2_cleaned.csv",
+        "page_number": 294,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Defined benefit plan assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                31.0
+            ],
+            [
+                "Unnamed: 2",
+                36.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_294_table_2_cleaned.csv",
+        "page_number": 294,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Prepaid expenses",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                343.0
+            ],
+            [
+                "Unnamed: 2",
+                332.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 343.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 332.0,
+                "percentage_change": 3.31
+            }
+        ]
+    },
+    {
+        "table_filename": "page_294_table_2_cleaned.csv",
+        "page_number": 294,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total non-current other assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                2121.0
+            ],
+            [
+                "Unnamed: 2",
+                2318.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_294_table_2_cleaned.csv",
+        "page_number": 294,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Unbilled revenues #",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                4845.0
+            ],
+            [
+                "Unnamed: 2",
+                6972.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 4845.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 6972.0,
+                "percentage_change": -30.51
+            }
+        ]
+    },
+    {
+        "table_filename": "page_294_table_2_cleaned.csv",
+        "page_number": 294,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Prepaid expenses",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                3329.0
+            ],
+            [
+                "Unnamed: 2",
+                2745.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 3329.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 2745.0,
+                "percentage_change": 21.28
+            }
+        ]
+    },
+    {
+        "table_filename": "page_296_table_1_cleaned.csv",
+        "page_number": 296,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Cash and cash equivalents\n(Refer to Note 2.9)",
+        "extracted_values": [
+            [
+                "Amortized",
+                14786.0
+            ],
+            [
+                "Financial assets / liabilities",
+                0.0
+            ],
+            [
+                "Unnamed: 3",
+                0.0
+            ],
+            [
+                "Financial assets / liabilities.1",
+                0.0
+            ],
+            [
+                "Unnamed: 5",
+                0.0
+            ],
+            [
+                "Total",
+                14786.0
+            ],
+            [
+                "Total fair",
+                14786.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_296_table_1_cleaned.csv",
+        "page_number": 296,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial assets\n(Refer to Note 2.7)(3)",
+        "extracted_values": [
+            [
+                "Amortized",
+                15106.0
+            ],
+            [
+                "Financial assets / liabilities",
+                0.0
+            ],
+            [
+                "Unnamed: 3",
+                61.0
+            ],
+            [
+                "Financial assets / liabilities.1",
+                0.0
+            ],
+            [
+                "Unnamed: 5",
+                23.0
+            ],
+            [
+                "Total",
+                15190.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_296_table_1_cleaned.csv",
+        "page_number": 296,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Lease liabilities (Refer to Note 2.21)",
+        "extracted_values": [
+            [
+                "Amortized",
+                8359.0
+            ],
+            [
+                "Financial assets / liabilities",
+                0.0
+            ],
+            [
+                "Unnamed: 3",
+                0.0
+            ],
+            [
+                "Financial assets / liabilities.1",
+                0.0
+            ],
+            [
+                "Unnamed: 5",
+                0.0
+            ],
+            [
+                "Total",
+                8359.0
+            ],
+            [
+                "Total fair",
+                8359.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_296_table_1_cleaned.csv",
+        "page_number": 296,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Financial liability under option\narrangements (Refer to Note 2.13)",
+        "extracted_values": [
+            [
+                "Amortized",
+                0.0
+            ],
+            [
+                "Financial assets / liabilities",
+                0.0
+            ],
+            [
+                "Unnamed: 3",
+                597.0
+            ],
+            [
+                "Financial assets / liabilities.1",
+                0.0
+            ],
+            [
+                "Unnamed: 5",
+                0.0
+            ],
+            [
+                "Total",
+                597.0
+            ],
+            [
+                "Total fair",
+                597.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_296_table_1_cleaned.csv",
+        "page_number": 296,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other financial liabilities\n(Refer to Note 2.13)",
+        "extracted_values": [
+            [
+                "Amortized",
+                15750.0
+            ],
+            [
+                "Financial assets / liabilities",
+                0.0
+            ],
+            [
+                "Unnamed: 3",
+                30.0
+            ],
+            [
+                "Financial assets / liabilities.1",
+                0.0
+            ],
+            [
+                "Unnamed: 5",
+                1.0
+            ],
+            [
+                "Total",
+                15781.0
+            ],
+            [
+                "Total fair",
+                15781.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net current assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                43866.0
+            ],
+            [
+                "Unnamed: 2",
+                24640.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Right-of-use assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                3303.0
+            ],
+            [
+                "Unnamed: 2",
+                3561.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Goodwill and other intangible assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                211.0
+            ],
+            [
+                "Unnamed: 2",
+                214.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other non-current assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                29394.0
+            ],
+            [
+                "Unnamed: 2",
+                33549.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                114950.0
+            ],
+            [
+                "Unnamed: 2",
+                101337.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Non-current lease liabilities",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                3088.0
+            ],
+            [
+                "Unnamed: 2",
+                3553.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other non-current liabilities",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                3600.0
+            ],
+            [
+                "Unnamed: 2",
+                2597.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Retained earnings \u2013 Opening balance",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                52183.0
+            ],
+            [
+                "Unnamed: 2",
+                55449.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 52183.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 55449.0,
+                "percentage_change": -5.89
+            }
+        ]
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Profit for the year",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                27234.0
+            ],
+            [
+                "Unnamed: 2",
+                23268.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 27234.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 23268.0,
+                "percentage_change": 17.04
+            }
+        ]
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Impact on adoption of amendment to Ind AS 37,\nProvisions, Contingent Liabilities and Contingent Assets",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                0.0
+            ],
+            [
+                "Unnamed: 2",
+                -9.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Retained earnings \u2013 Closing balance",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                62551.0
+            ],
+            [
+                "Unnamed: 2",
+                52183.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 62551.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": 52183.0,
+                "percentage_change": 19.87
+            }
+        ]
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Other comprehensive income",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                23.0
+            ],
+            [
+                "Unnamed: 2",
+                -264.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "As at March 31,",
+                "value_current": 23.0,
+                "period_previous": "Unnamed: 2",
+                "value_previous": -264.0,
+                "percentage_change": 108.71
+            }
+        ]
+    },
+    {
+        "table_filename": "page_30_table_1_cleaned.csv",
+        "page_number": 30,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Total equity and liabilities",
+        "extracted_values": [
+            [
+                "As at March 31,",
+                114950.0
+            ],
+            [
+                "Unnamed: 2",
+                101337.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_63_table_1_cleaned.csv",
+        "page_number": 63,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Operating expenses",
+        "extracted_values": [
+            [
+                "2,086,685",
+                287377.0
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_71_table_1_cleaned.csv",
+        "page_number": 71,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Revenue",
+        "extracted_values": [
+            [
+                "2024",
+                128933.0
+            ],
+            [
+                "2023",
+                124014.0
+            ],
+            [
+                "% change",
+                4.0
+            ],
+            [
+                "2024.1",
+                153670.0
+            ],
+            [
+                "2023.1",
+                146767.0
+            ],
+            [
+                "% change.1",
+                4.7
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 128933.0,
+                "period_previous": "2023",
+                "value_previous": 124014.0,
+                "percentage_change": 3.97
+            },
+            {
+                "period_current": "2023",
+                "value_current": 124014.0,
+                "period_previous": "% change",
+                "value_previous": 4.0,
+                "percentage_change": 3100250.0
+            },
+            {
+                "period_current": "% change",
+                "value_current": 4.0,
+                "period_previous": "2024.1",
+                "value_previous": 153670.0,
+                "percentage_change": -100.0
+            },
+            {
+                "period_current": "2024.1",
+                "value_current": 153670.0,
+                "period_previous": "2023.1",
+                "value_previous": 146767.0,
+                "percentage_change": 4.7
+            },
+            {
+                "period_current": "2023.1",
+                "value_current": 146767.0,
+                "period_previous": "% change.1",
+                "value_previous": 4.7,
+                "percentage_change": 3122602.13
+            }
+        ]
+    },
+    {
+        "table_filename": "page_72_table_1_cleaned.csv",
+        "page_number": 72,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Income tax expense (In \u20b9 crore)",
+        "extracted_values": [
+            [
+                "2024",
+                8719.0
+            ],
+            [
+                "2023",
+                8375.0
+            ],
+            [
+                "2024.1",
+                9740.0
+            ],
+            [
+                "2023.1",
+                9214.0
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 8719.0,
+                "period_previous": "2023",
+                "value_previous": 8375.0,
+                "percentage_change": 4.11
+            },
+            {
+                "period_current": "2023",
+                "value_current": 8375.0,
+                "period_previous": "2024.1",
+                "value_previous": 9740.0,
+                "percentage_change": -14.01
+            },
+            {
+                "period_current": "2024.1",
+                "value_current": 9740.0,
+                "period_previous": "2023.1",
+                "value_previous": 9214.0,
+                "percentage_change": 5.71
+            }
+        ]
+    },
+    {
+        "table_filename": "page_73_table_1_cleaned.csv",
+        "page_number": 73,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Price / Earnings",
+        "extracted_values": [
+            [
+                "2024.0",
+                23.6
+            ],
+            [
+                "2023.0",
+                24.8
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024.0",
+                "value_current": 23.6,
+                "period_previous": "2023.0",
+                "value_previous": 24.8,
+                "percentage_change": -4.84
+            }
+        ]
+    },
+    {
+        "table_filename": "page_73_table_1_cleaned.csv",
+        "page_number": 73,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Cash and investment(2)\nas a % of total assets",
+        "extracted_values": [
+            [
+                "2024",
+                26.6
+            ],
+            [
+                "2023",
+                22.2
+            ],
+            [
+                "2024.0",
+                28.3
+            ],
+            [
+                "2023.0",
+                24.9
+            ]
+        ],
+        "yoy_growth_analysis": []
+    },
+    {
+        "table_filename": "page_73_table_1_cleaned.csv",
+        "page_number": 73,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Revenue growth (%)",
+        "extracted_values": [
+            [
+                "2024",
+                4.0
+            ],
+            [
+                "2023",
+                19.3
+            ],
+            [
+                "2024.0",
+                4.7
+            ],
+            [
+                "2023.0",
+                20.7
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 4.0,
+                "period_previous": "2023",
+                "value_previous": 19.3,
+                "percentage_change": -79.27
+            },
+            {
+                "period_current": "2023",
+                "value_current": 19.3,
+                "period_previous": "2024.0",
+                "value_previous": 4.7,
+                "percentage_change": 310.64
+            },
+            {
+                "period_current": "2024.0",
+                "value_current": 4.7,
+                "period_previous": "2023.0",
+                "value_previous": 20.7,
+                "percentage_change": -77.29
+            }
+        ]
+    },
+    {
+        "table_filename": "page_73_table_1_cleaned.csv",
+        "page_number": 73,
+        "source_report": "infosys-annual-report",
+        "metric_label": "Net profit margin (%)",
+        "extracted_values": [
+            [
+                "2024",
+                21.1
+            ],
+            [
+                "2023",
+                18.8
+            ],
+            [
+                "2024.0",
+                17.1
+            ],
+            [
+                "2023.0",
+                16.4
+            ]
+        ],
+        "yoy_growth_analysis": [
+            {
+                "period_current": "2024",
+                "value_current": 21.1,
+                "period_previous": "2023",
+                "value_previous": 18.8,
+                "percentage_change": 12.23
+            },
+            {
+                "period_current": "2023",
+                "value_current": 18.8,
+                "period_previous": "2024.0",
+                "value_previous": 17.1,
+                "percentage_change": 9.94
+            },
+            {
+                "period_current": "2024.0",
+                "value_current": 17.1,
+                "period_previous": "2023.0",
+                "value_previous": 16.4,
+                "percentage_change": 4.27
+            }
+        ]
+    }
+]

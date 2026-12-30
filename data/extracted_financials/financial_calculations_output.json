@@ -1,0 +1,173 @@
+[
+    {
+        "table_filename": "page_15_table_1_cleaned.csv",
+        "page_number": 15,
+        "metric_label": "Net profit*#",
+        "extracted_values": [
+            [
+                "1,53,670",
+                26233.0
+            ],
+            [
+                "1,46,767",
+                24095.0
+            ],
+            [
+                "1,21,641",
+                22110.0
+            ],
+            [
+                "1,00,472",
+                19351.0
+            ],
+            [
+                "90,791",
+                16594.0
+            ]
+        ],
+        "growth_analysis": [
+            {
+                "period_current": "1,53,670",
+                "value_current": 26233.0,
+                "period_previous": "1,46,767",
+                "value_previous": 24095.0,
+                "percentage_change": 8.87
+            },
+            {
+                "period_current": "1,46,767",
+                "value_current": 24095.0,
+                "period_previous": "1,21,641",
+                "value_previous": 22110.0,
+                "percentage_change": 8.98
+            },
+            {
+                "period_current": "1,21,641",
+                "value_current": 22110.0,
+                "period_previous": "1,00,472",
+                "value_previous": 19351.0,
+                "percentage_change": 14.26
+            },
+            {
+                "period_current": "1,00,472",
+                "value_current": 19351.0,
+                "period_previous": "90,791",
+                "value_previous": 16594.0,
+                "percentage_change": 16.61
+            }
+        ]
+    },
+    {
+        "table_filename": "page_15_table_1_cleaned.csv",
+        "page_number": 15,
+        "metric_label": "Revenues*",
+        "extracted_values": [
+            [
+                "1,53,670",
+                18562.0
+            ],
+            [
+                "1,46,767",
+                18212.0
+            ],
+            [
+                "1,21,641",
+                16311.0
+            ],
+            [
+                "1,00,472",
+                13561.0
+            ],
+            [
+                "90,791",
+                12780.0
+            ]
+        ],
+        "growth_analysis": [
+            {
+                "period_current": "1,53,670",
+                "value_current": 18562.0,
+                "period_previous": "1,46,767",
+                "value_previous": 18212.0,
+                "percentage_change": 1.92
+            },
+            {
+                "period_current": "1,46,767",
+                "value_current": 18212.0,
+                "period_previous": "1,21,641",
+                "value_previous": 16311.0,
+                "percentage_change": 11.65
+            },
+            {
+                "period_current": "1,21,641",
+                "value_current": 16311.0,
+                "period_previous": "1,00,472",
+                "value_previous": 13561.0,
+                "percentage_change": 20.28
+            },
+            {
+                "period_current": "1,00,472",
+                "value_current": 13561.0,
+                "period_previous": "90,791",
+                "value_previous": 12780.0,
+                "percentage_change": 6.11
+            }
+        ]
+    },
+    {
+        "table_filename": "page_15_table_1_cleaned.csv",
+        "page_number": 15,
+        "metric_label": "Net profit*#",
+        "extracted_values": [
+            [
+                "1,53,670",
+                3167.0
+            ],
+            [
+                "1,46,767",
+                2981.0
+            ],
+            [
+                "1,21,641",
+                2963.0
+            ],
+            [
+                "1,00,472",
+                2613.0
+            ],
+            [
+                "90,791",
+                2331.0
+            ]
+        ],
+        "growth_analysis": [
+            {
+                "period_current": "1,53,670",
+                "value_current": 3167.0,
+                "period_previous": "1,46,767",
+                "value_previous": 2981.0,
+                "percentage_change": 6.24
+            },
+            {
+                "period_current": "1,46,767",
+                "value_current": 2981.0,
+                "period_previous": "1,21,641",
+                "value_previous": 2963.0,
+                "percentage_change": 0.61
+            },
+            {
+                "period_current": "1,21,641",
+                "value_current": 2963.0,
+                "period_previous": "1,00,472",
+                "value_previous": 2613.0,
+                "percentage_change": 13.39
+            },
+            {
+                "period_current": "1,00,472",
+                "value_current": 2613.0,
+                "period_previous": "90,791",
+                "value_previous": 2331.0,
+                "percentage_change": 12.1
+            }
+        ]
+    }
+]
