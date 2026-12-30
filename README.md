@@ -25,36 +25,35 @@ This project simplifies financial research through intelligent document retrieva
 
 ### 1. Installation
 Clone the repository and install dependencies:
-`ash
+```bash
 pip install -r requirements.txt
-`
+```
 
 ### 2. Environment Setup
 Create a .env file in the root directory and add your Google Gemini API key:
-`env
+```env
 GOOGLE_API_KEY=your_google_api_key_here
-`
+```
 
 ### 3. Run the Streamlit Dashboard
 Launch the interactive web application:
-`ash
+```bash
 streamlit run app/main.py
-`
+```
 
 ### 4. Run the Evaluation Test Suite
 Run the automated test suite and generate evaluation reports:
-`ash
+```bash
 python -m unittest tests/run_evaluation.py
-`
+```
 
 ---
 
 ## Architecture & Project Structure
-- pp/ — Streamlit web application interface (main.py)
-- src/ — Core RAG ingestion, embeddings, vector store, and search logic
-- inancial_analysis/ — Table extraction and cleaning scripts
-- inancial_calculations/ — Financial metrics extraction and YoY calculations
-- 	ests/ — Automated test suite and evaluation runner (
-un_evaluation.py)
-- config.py — Centralized configuration management
-- evaluation_report.md — Detailed performance metrics report
+- `app/` — Streamlit web application interface (`main.py`)
+- `src/` — Core RAG ingestion, embeddings, vector store, and search logic
+- `financial_analysis/` — Table extraction and cleaning scripts
+- `financial_calculations/` — Financial metrics extraction and YoY calculations
+- `tests/` — Automated test suite and evaluation runner (`run_evaluation.py`)
+- `config.py` — Centralized configuration management
+- `evaluation_report.md` — Detailed performance metrics report
