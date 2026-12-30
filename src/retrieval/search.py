@@ -65,11 +65,18 @@ def extract_year_from_query(query: str) -> Optional[str]:
     return None
 
 def hybrid_search(user_query: str, top_k: int = 5, financial_year: Optional[str] = None, financial_years: Optional[List[str]] = None) -> Dict[str, Any]:
-    detected_fy = financial_year or extract_year_from_query(user_query)
+    query_fy = extract_year_from_query(user_query)
+    # Prioritize query year if explicitly mentioned in user query over sidebar filters
+    detected_fy = query_fy or financial_year
     
     where_filter = None
     if financial_years:
-        where_filter = {"financial_year": {"$in": financial_years}}
+        if query_fy and query_fy in financial_years:
+            where_filter = {"financial_year": query_fy}
+        elif query_fy:
+            where_filter = {"financial_year": query_fy}
+        else:
+            where_filter = {"financial_year": {"$in": financial_years}}
     elif detected_fy:
         where_filter = {"financial_year": detected_fy}
 
@@ -98,7 +105,10 @@ def hybrid_search(user_query: str, top_k: int = 5, financial_year: Optional[str]
             if count >= dense_n:
                 break
             meta = _bm25_corpus_metadatas[idx]
-            if financial_years and meta.get("financial_year") not in financial_years:
+            fy_meta = meta.get("financial_year")
+            if financial_years and fy_meta not in financial_years and (not query_fy or fy_meta != query_fy):
+                continue
+            if detected_fy and fy_meta != detected_fy and not financial_years:
                 continue
             sparse_docs.append(_bm25_corpus_texts[idx])
             sparse_metas.append(meta)
