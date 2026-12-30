@@ -1,4 +1,4 @@
-[
+evaluation_cases = [
   {
     "id": "Q01",
     "question": "What was Infosys' total revenue in FY2024?",
@@ -75,3 +75,4 @@
     "answer": "UNANSWERABLE"
   }
 ]
+
