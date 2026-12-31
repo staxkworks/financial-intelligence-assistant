@@ -3,7 +3,14 @@ import os
 import json
 import pandas as pd
 import plotly.express as px
+import sys
 from pathlib import Path
+
+# Add project root directory to sys.path so config, src, and financial_calculations can be imported
+root_dir = Path(__file__).resolve().parent.parent
+if str(root_dir) not in sys.path:
+    sys.path.insert(0, str(root_dir))
+
 from openai import OpenAI
 from config import GOOGLE_API_KEY, GOOGLE_BASE_URL, DEFAULT_MODELS, DEFAULT_TOP_K
 
