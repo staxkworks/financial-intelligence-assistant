@@ -1,138 +1,47 @@
-# Financial Intelligence & Research Assistant
+# Document Intelligence — Domain-Agnostic PDF Research Assistant
 
-## Overview
-
-An AI-powered financial research assistant that uses Retrieval-Augmented
-Generation (RAG) to analyze corporate annual reports. It answers financial
-questions with supporting evidence, precise page citations, and year-over-year
-comparison tables.
-
-## Business Problem
-
-Financial analysts spend considerable time manually searching lengthy annual
-reports, financial statements, and management commentary to understand company
-performance.
-
-This project simplifies financial research through intelligent document
-retrieval, LLM-powered analysis, and Python-based financial calculations.
-
-## Supported Documents
-
-Upload any corporate annual report PDF directly inside the React chat box to ask
-questions with page-level citations. You can optionally place source PDFs in
-`data/raw/` before running the batch ingestion scripts.
+Upload **any PDF** (research papers, legal contracts, product manuals, financial reports, etc.) and ask grounded questions with exact page citations, extracted tables, and document structure analytics.
 
 ## Key Features
 
-- **Multi-document financial research:** Hybrid search combining BM25, dense
-  vector embeddings, ChromaDB, and cross-encoder reranking.
-- **Evidence-backed answers:** Responses cite the annual report, financial
-  year, and page number.
-- **Structured financial metrics:** Automated extraction, profit-margin
-  calculations, and year-over-year growth analysis.
-- **Streamlit web dashboard:** Interactive chat, comparison tables, and
-  financial charts.
+- **Any-PDF Runtime Upload:** Upload or drag-and-drop any `.pdf` right inside the React chat box.
+- **Per-Document Isolation:** Every PDF gets its own folder (`data/documents/<doc_id>/`) and its own ChromaDB collection (`doc_<doc_id>`), so results never mix.
+- **Automatic Metadata Extraction:** Derives document title, author/entity, table of contents/sections, page stats, and tables directly from the PDF.
+- **Edge-Case Handling:** Validates empty, encrypted/password-protected, corrupted, oversized, and scanned (image-only) PDFs with clear error messages.
+- **Strict Grounding:** Answers strictly from the selected document's context with page citations; says *"I could not find this information in the uploaded document."* when missing.
+- **Extracted Tables & Document Overview:** Inspect/filter/export extracted PDF tables as CSV and visualize word density per page.
 
----
+## Project Structure
+
+- `config.py` — Centralized settings (API keys, models, chunk size, overlap, limits, storage paths)
+- `src/ingestion/pdf_parser.py` — PDF validation, text + table extraction, metadata/section detection
+- `src/ingestion/chunker.py` — Overlapping text chunking with page/section metadata
+- `src/retrieval/embeddings.py` — Lazy sentence-transformer embedding loader
+- `src/retrieval/vector_store.py` — Per-document isolated ChromaDB collections
+- `src/retrieval/search.py` — Per-document hybrid search (vector + keyword via RRF)
+- `src/rag/llm.py` — Grounded Gemini answer generation with page citations
+- `backend/doc_store.py` — Per-document storage manager calling `src/`
+- `backend/assistant.py` — Thin Q&A wrapper calling `src/retrieval` and `src/rag`
+- `backend/main.py` — FastAPI REST API (`/api/upload`, `/api/documents`, `/api/chat`, etc.)
+- `frontend/` — React + Vite + Tailwind web interface
+- `tests/test_document_pipeline.py` — Unit tests across unrelated PDFs and edge cases
 
 ## Quick Start
 
-Python 3.11 is used by the project CI workflow.
+1. Set `GOOGLE_API_KEY` in `.env` in the repository root.
+2. Start the FastAPI backend:
+   ```powershell
+   .venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+   ```
+3. Start the React frontend:
+   ```powershell
+   cd frontend
+   npm run dev
+   ```
+4. Open `http://localhost:5173`, upload any PDF, and start asking questions.
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/staxkworks/financial-intelligence-assistant.git
-cd financial-intelligence-assistant
-```
-
-### 2. Create a virtual environment and install dependencies
-
-**Windows (PowerShell):**
-
-```powershell
-py -3.11 -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
-
-**macOS/Linux:**
-
-```bash
-python3.11 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
-
-### 3. Configure the API key
-
-Create a `.env` file in the repository root:
-
-```env
-GOOGLE_API_KEY=your_google_api_key
-```
-
-Alternatively, set `GOOGLE_API_KEY` in your terminal:
-
-**Windows (PowerShell):**
+## Run Tests
 
 ```powershell
-$env:GOOGLE_API_KEY="your_google_api_key"
+.venv\Scripts\python.exe -m unittest tests/test_document_pipeline.py
 ```
-
-**macOS/Linux:**
-
-```bash
-export GOOGLE_API_KEY="your_google_api_key"
-```
-
-### 4. Run the dashboard
-
-```bash
-streamlit run app/main.py
-```
-
-Open the local URL displayed by Streamlit in your browser.
-
-### 5. Run tests
-
-Run the evaluation suite:
-
-```bash
-python -m unittest tests/run_evaluation.py
-```
-
-Run the multi-year comparison tests:
-
-```bash
-python -m unittest tests/test_multi_year_comparison.py
-```
-
----
-
-## Architecture & Project Structure
-
-- `app/main.py` - Streamlit web application interface
-- `src/` - RAG ingestion, embeddings, vector store, retrieval, and evaluation
-  support
-- `financial_analysis/` - Annual-report table extraction and cleaning scripts
-- `financial_calculations/` - Financial metrics extraction and year-over-year
-  calculations
-- `tests/` - Unit and evaluation tests
-- `config.py` - Environment variables, API settings, model names, and database
-  paths
-- `chroma_db/` - Persistent ChromaDB vector index
-- `data/extracted_financials/` - Generated financial metrics and comparison
-  reports
-- `evaluation_report.md` - Generated performance metrics report
-
-## Troubleshooting
-
-- If Streamlit reports that `GOOGLE_API_KEY` is missing, verify that the `.env`
-  file exists in the repository root or that the environment variable is set
-  in the active terminal.
-- If imports fail, confirm that the virtual environment is active and that
-  dependencies were installed with
-  `python -m pip install -r requirements.txt`.

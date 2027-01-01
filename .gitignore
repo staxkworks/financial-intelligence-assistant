@@ -14,8 +14,10 @@ frontend/dist/
 .env
 
 # Generated data
+data/documents/
 data/processed/
 data/raw/
+chroma_db/
 
 # Editor
 .vscode/

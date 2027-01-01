@@ -1,188 +1,95 @@
+"""
+Per-document hybrid search (vector similarity + BM25/keyword ranking).
+
+Always searches strictly inside ONE document's chunks/index (`doc_id`),
+so results from unrelated PDFs never mix.
+"""
+
 import re
-import os
-from typing import Optional, List, Dict, Any
-from pydantic import BaseModel, Field
+from typing import List, Dict, Any
+from config import DEFAULT_TOP_K
+from .vector_store import get_doc_collection
 
-try:
-    from .embeddings import model
-    from .vector_store import collection
-except ImportError:
-    from embeddings import model
-    from vector_store import collection
+# Minimal generic stop-words list for keyword scoring fallback
+_STOP_WORDS = {
+    "the", "a", "an", "is", "are", "was", "were", "in", "on", "at", "to", "for",
+    "of", "and", "or", "by", "with", "from", "as", "what", "which", "how", "did",
+    "does", "do", "this", "that", "these", "those", "be", "been", "has", "have",
+    "had", "it", "its", "their", "about", "tell", "me", "give", "show", "please",
+}
 
-from rank_bm25 import BM25Okapi
-from sentence_transformers import CrossEncoder
 
-class SearchQuery(BaseModel):
-    user_query: str = Field(min_length=3)
-    top_k: int = Field(default=5, gt=0, le=20)
-    financial_year: Optional[str] = None
-    financial_years: Optional[List[str]] = Field(default=None, min_length=1)
+def _keyword_search(query: str, chunks: List[Dict[str, Any]], top_k: int) -> List[Dict[str, Any]]:
+    """Simple, fast keyword + exact-phrase scorer over a document's chunks."""
+    if not chunks:
+        return []
 
-_cross_encoder = None
-def get_cross_encoder():
-    global _cross_encoder
-    if _cross_encoder is None:
+    tokens = [t for t in re.findall(r"\w+", query.lower()) if t not in _STOP_WORDS and len(t) > 1]
+    query_lower = query.lower().strip()
+
+    if not tokens:
+        return chunks[:top_k]
+
+    scored = []
+    for idx, chunk in enumerate(chunks):
+        text_lower = chunk["text"].lower()
+        unique_hits = sum(1 for kw in set(tokens) if kw in text_lower)
+        total_hits = sum(text_lower.count(kw) for kw in tokens)
+        phrase_bonus = 5 if query_lower in text_lower else 0
+        score = (unique_hits * 3) + total_hits + phrase_bonus
+        scored.append((score, idx, chunk))
+
+    scored.sort(key=lambda item: (-item[0], item[1]))
+    return [item[2] for item in scored[:top_k]]
+
+
+def search_document(
+    doc_id: str,
+    query: str,
+    chunks: List[Dict[str, Any]],
+    top_k: int = DEFAULT_TOP_K,
+) -> Dict[str, Any]:
+    """
+    Search a single document using:
+    1. Its isolated ChromaDB collection (if indexed), combined with
+    2. Simple keyword ranking over its chunks using Reciprocal Rank Fusion (RRF).
+    """
+    kw_results = _keyword_search(query, chunks, top_k=max(top_k * 2, 10))
+
+    dense_results: List[Dict[str, Any]] = []
+    collection = get_doc_collection(doc_id)
+    if collection is not None:
         try:
-            _cross_encoder = CrossEncoder("cross-encoder/ms-marco-MiniLM-L-6-v2")
+            res = collection.query(
+                query_texts=[query],
+                n_results=min(max(top_k * 2, 10), max(len(chunks), 1)),
+                include=["documents", "metadatas"],
+            )
+            docs = res.get("documents", [[]])[0]
+            metas = res.get("metadatas", [[]])[0]
+            dense_results = [{"text": d, "metadata": m} for d, m in zip(docs, metas)]
         except Exception:
-            _cross_encoder = None
-    return _cross_encoder
+            dense_results = []
 
-_bm25_index = None
-_bm25_corpus_texts = []
-_bm25_corpus_metadatas = []
-
-def initialize_bm25():
-    global _bm25_index, _bm25_corpus_texts, _bm25_corpus_metadatas
-    if _bm25_index is not None:
-        return
-    try:
-        data = collection.get(include=["documents", "metadatas"])
-        _bm25_corpus_texts = data.get("documents", [])
-        _bm25_corpus_metadatas = data.get("metadatas", [])
-        if _bm25_corpus_texts:
-            tokenized_corpus = [doc.lower().split() for doc in _bm25_corpus_texts]
-            _bm25_index = BM25Okapi(tokenized_corpus)
-    except Exception as e:
-        print(f"Warning: BM25 init error: {e}")
-        _bm25_index = None
-
-initialize_bm25()
-
-
-def extract_year_from_query(query: str) -> Optional[str]:
-    query_upper = query.upper()
-    match_fy = re.search(r'FY\s*(20\d{2}|\d{2})', query_upper)
-    if match_fy:
-        val = match_fy.group(1)
-        if len(val) == 2:
-            return f"FY20{val}"
-        return f"FY{val}"
-    match_year = re.search(r'\b(202[4-6])\b', query)
-    if match_year:
-        return f"FY{match_year.group(1)}"
-    return None
-
-def hybrid_search(user_query: str, top_k: int = 5, financial_year: Optional[str] = None, financial_years: Optional[List[str]] = None) -> Dict[str, Any]:
-    query_fy = extract_year_from_query(user_query)
-    # Prioritize query year if explicitly mentioned in user query over sidebar filters
-    detected_fy = query_fy or financial_year
-    
-    where_filter = None
-    if financial_years:
-        if query_fy and query_fy in financial_years:
-            where_filter = {"financial_year": query_fy}
-        elif query_fy:
-            where_filter = {"financial_year": query_fy}
-        else:
-            where_filter = {"financial_year": {"$in": financial_years}}
-    elif detected_fy:
-        where_filter = {"financial_year": detected_fy}
-
-    dense_n = max(top_k * 3, 15)
-    query_params = {
-        "query_texts": [user_query],
-        "n_results": dense_n,
-        "include": ["documents", "metadatas", "distances"]
-    }
-    if where_filter:
-        query_params["where"] = where_filter
-
-    dense_results = collection.query(**query_params)
-    dense_docs = dense_results.get("documents", [[]])[0]
-    dense_metas = dense_results.get("metadatas", [[]])[0]
-    dense_rank_map = {doc: i for i, doc in enumerate(dense_docs)}
-
-    sparse_docs = []
-    sparse_metas = []
-    if _bm25_index and _bm25_corpus_texts:
-        tokenized_query = user_query.lower().split()
-        bm25_scores = _bm25_index.get_scores(tokenized_query)
-        sorted_indices = sorted(range(len(bm25_scores)), key=lambda i: bm25_scores[i], reverse=True)
-        count = 0
-        for idx in sorted_indices:
-            if count >= dense_n:
-                break
-            meta = _bm25_corpus_metadatas[idx]
-            fy_meta = meta.get("financial_year")
-            if financial_years and fy_meta not in financial_years and (not query_fy or fy_meta != query_fy):
-                continue
-            if detected_fy and fy_meta != detected_fy and not financial_years:
-                continue
-            sparse_docs.append(_bm25_corpus_texts[idx])
-            sparse_metas.append(meta)
-            count += 1
-
-    sparse_rank_map = {doc: i for i, doc in enumerate(sparse_docs)}
+    # Fuse rankings with simple RRF so both exact keywords and semantic matches win
     rrf_k = 60
-    combined_scores = {}
-    doc_meta_map = {}
-    all_candidate_docs = list(set(dense_docs + sparse_docs))
+    scores: Dict[str, float] = {}
+    lookup: Dict[str, Dict[str, Any]] = {}
 
-    for doc in all_candidate_docs:
-        score = 0.0
-        if doc in dense_rank_map:
-            score += 1.0 / (rrf_k + dense_rank_map[doc] + 1)
-            idx = dense_docs.index(doc)
-            doc_meta_map[doc] = dense_metas[idx]
-        if doc in sparse_rank_map:
-            score += 1.0 / (rrf_k + sparse_rank_map[doc] + 1)
-            if doc not in doc_meta_map:
-                idx = sparse_docs.index(doc)
-                doc_meta_map[doc] = sparse_metas[idx]
-        combined_scores[doc] = score
+    for rank, item in enumerate(kw_results):
+        key = item["text"]
+        scores[key] = scores.get(key, 0.0) + 1.0 / (rrf_k + rank + 1)
+        lookup[key] = item
 
-    sorted_candidates = sorted(all_candidate_docs, key=lambda d: combined_scores[d], reverse=True)
-    rerank_pool = sorted_candidates[:max(top_k * 2, 10)]
+    for rank, item in enumerate(dense_results):
+        key = item["text"]
+        scores[key] = scores.get(key, 0.0) + 1.0 / (rrf_k + rank + 1)
+        lookup[key] = item
 
-    ce = get_cross_encoder()
-    if ce and rerank_pool:
-        pairs = [[user_query, doc] for doc in rerank_pool]
-        try:
-            ce_scores = ce.predict(pairs)
-            scored_pool = sorted(zip(rerank_pool, ce_scores), key=lambda x: x[1], reverse=True)
-            final_docs = [item[0] for item in scored_pool[:top_k]]
-        except Exception:
-            final_docs = rerank_pool[:top_k]
-    else:
-        final_docs = rerank_pool[:top_k]
-
-    unique_docs = []
-    unique_metas = []
-    seen = set()
-    for doc in final_docs:
-        snippet = doc.strip()
-        if snippet not in seen:
-            seen.add(snippet)
-            meta = doc_meta_map.get(doc, {})
-            formatted_meta = {
-                "source": meta.get("source", "Annual Report"),
-                "financial_year": meta.get("financial_year", "Unknown"),
-                "page_number": meta.get("page_number", "Unknown")
-            }
-            unique_docs.append(doc)
-            unique_metas.append(formatted_meta)
-
-    if not unique_docs:
-        return {"documents": [[]], "metadatas": [[]], "distances": [[]], "unanswerable": True}
+    ranked = sorted(scores.items(), key=lambda pair: -pair[1])
+    top_items = [lookup[k] for k, _ in ranked[:top_k]]
 
     return {
-        "documents": [unique_docs[:top_k]],
-        "metadatas": [unique_metas[:top_k]],
-        "distances": [[0.0] * min(len(unique_docs), top_k)],
-        "unanswerable": False
+        "documents": [[item["text"] for item in top_items]],
+        "metadatas": [[item["metadata"] for item in top_items]],
     }
-
-def retrieve_all(user_query: str, top_k: int = 5) -> Dict[str, Any]:
-    return hybrid_search(user_query, top_k=top_k)
-
-def retrieve_by_year(user_query: str, financial_year: str, top_k: int = 5) -> Dict[str, Any]:
-    return hybrid_search(user_query, top_k=top_k, financial_year=financial_year)
-
-def retrieve_multiple_years(user_query: str, financial_years: List[str], top_k: int = 5) -> Dict[str, Any]:
-    return hybrid_search(user_query, top_k=top_k, financial_years=financial_years)
-
-def search_documents(user_query: str, top_k: int = 5) -> Dict[str, Any]:
-    return hybrid_search(user_query, top_k=top_k)
-

@@ -1,0 +1,124 @@
+================================================================================
+CHANGES MADE — DOMAIN-AGNOSTIC PDF INTELLIGENCE REFACTOR
+================================================================================
+
+1. SUMMARY
+----------
+The project has been refactored into a simple, domain-agnostic PDF research
+assistant that works with ANY PDF (research papers, legal contracts, product
+manuals, reports, etc.) while reusing the existing `src/` pipeline.
+
+All hardcoded Infosys references, financial-only labels, currencies, fiscal
+year regexes, legacy scripts, pre-indexed sample data, and extra .txt files
+were removed.
+
+
+2. CONFIGURATION (`config.py`)
+------------------------------
+Centralized all settings in `config.py`:
+- API settings: `GOOGLE_API_KEY`, `GOOGLE_BASE_URL`
+- Models: `DEFAULT_MODELS`, `EMBEDDING_MODEL`, `CROSS_ENCODER_MODEL`
+- Chunking & retrieval: `CHUNK_SIZE`, `CHUNK_OVERLAP`, `DEFAULT_TOP_K`
+- Upload limits: `MAX_UPLOAD_MB`, `MAX_PAGES`, `MIN_TEXT_CHARS`
+- Storage paths: `STORAGE_DIR` (`./data/documents`), `CHROMA_DB_PATH` (`./chroma_db`)
+
+
+3. REUSED & SIMPLIFIED `src/` MODULES
+-------------------------------------
+- `src/ingestion/pdf_parser.py`
+    * Extracts body text and tables (converted to Markdown + structured rows).
+    * Auto-derives document `title`, `entity`/author, `sections` (TOC bookmarks
+      with heading fallback), `num_pages`, `word_count`, and `table_count`.
+    * Validates edge cases with clear error messages: empty, corrupted,
+      encrypted/password-protected, oversized, zero-page, and scanned PDFs.
+- `src/ingestion/chunker.py`
+    * Domain-agnostic overlapping chunker using `CHUNK_SIZE` and `CHUNK_OVERLAP`
+      from `config.py`.
+    * Tags chunks with `doc_id`, `title`, `source`, `page_number`, and `section`.
+- `src/retrieval/embeddings.py`
+    * Lazy loader for the embedding model configured in `config.py`.
+- `src/retrieval/vector_store.py`
+    * Removed global import-time indexing and hardcoded collection names.
+    * Uses isolated per-document ChromaDB collections (`doc_<doc_id>`).
+- `src/retrieval/search.py`
+    * Per-document hybrid search combining isolated vector results and keyword
+      ranking via Reciprocal Rank Fusion (RRF).
+- `src/rag/llm.py`
+    * Generic, strictly grounded system prompt. Explicitly responds:
+      "I could not find this information in the uploaded document." when absent.
+- `src/evaluation/evaluation_question.py`
+    * Generic evaluation question templates for any PDF document.
+
+
+4. SIMPLIFIED BACKEND (`backend/`)
+----------------------------------
+- `backend/doc_store.py`: Manages isolated per-document storage under
+  `data/documents/<doc_id>/data.json` and calls `src/` ingestion + indexing.
+- `backend/assistant.py`: Thin wrapper calling `search_document()` and
+  `generate_answer_from_chunks()` strictly scoped to `doc_id`.
+- `backend/main.py`: FastAPI REST API with:
+  * `GET    /`
+  * `POST   /api/upload`
+  * `GET    /api/documents`
+  * `GET    /api/documents/{doc_id}`
+  * `GET    /api/documents/{doc_id}/tables`
+  * `DELETE /api/documents/{doc_id}`
+  * `POST   /api/chat`
+
+
+5. DOMAIN-AGNOSTIC FRONTEND (`frontend/`)
+-----------------------------------------
+- `frontend/index.html` & `Header.jsx`: Generic "Document Intelligence" branding
+  with tabs: `Document Chat`, `Extracted Tables`, `Document Overview`.
+- `frontend/src/App.jsx`: Manages uploaded documents, active `doc_id`, and
+  lazy-loading of per-document tables and overview data.
+- `frontend/src/components/ChatView.jsx`: Runtime PDF upload/drag-and-drop,
+  document switcher, delete control, and dynamic suggested prompts generated
+  from the active PDF's derived sections and tables.
+- `frontend/src/components/ComparisonView.jsx`: Dynamic viewer for tables
+  extracted from the selected PDF, with row filtering and CSV export.
+- `frontend/src/components/TrendsView.jsx`: Dynamic Document Overview showing
+  derived title/entity, KPI cards (pages, words, tables, sections), an
+  interactive words-per-page SVG chart, and the detected section outline.
+- `frontend/src/utils/format.js`: Generic number formatting and CSV export.
+
+
+6. REMOVED FILES & DIRECTORIES
+------------------------------
+- Legacy domain-specific code: `financial_analysis/`, `financial_calculations/`
+- Legacy Infosys datasets & index: `data/cleaned_tables/`, `data/categorized/`,
+  `data/extracted_financials/`, `data/extracted_tables/`, `chroma_db/`
+- Legacy reports & tests: `evaluation_report.md`, `tests/run_evaluation.py`,
+  `tests/test_multi_year_comparison.py`
+- Extra text files: `PROJECT_REDESIGN_NOTES.txt`, `REMOVED_ITEMS.txt`
+- Updated `.gitignore` to ignore `data/documents/` and `chroma_db/`.
+- Updated `README.md` with generic documentation and run instructions.
+
+
+7. VERIFICATION RESULTS
+-----------------------
+- Repo-wide search for `infosys`, `infy`, `ar-24`, `ar-25`, `ar-26`, `crore`,
+  and `₹` (excluding `.git`, `.venv`, `node_modules`, `dist`): ZERO matches.
+- `tests/test_document_pipeline.py` (2 tests, both PASSED in 23.16s):
+  * Tested 3 unrelated PDFs:
+    1. Research paper (`quantum_paper.pdf`) with a bordered table
+    2. Legal contract (`msa_contract.pdf`)
+    3. Product manual (`solarpump_manual.pdf`)
+  * Verified derived title/entity/table extraction and strict cross-document
+    isolation (queries never mixed chunks between PDFs).
+  * Verified clear error handling for empty, corrupted, encrypted, and
+    scanned (image-only) PDFs.
+- React production build: `npm run build` succeeded in 3.56s.
+
+
+8. REMAINING LIMITATIONS
+------------------------
+- Scanned/image-only PDFs are detected and rejected with a clear message; OCR
+  (e.g. Tesseract) is not bundled.
+- Borderless tables or complex multi-page nested tables may not always be
+  detected by PyMuPDF's `find_tables()`.
+- Keyword fallback scoring uses an English stop-word list (though dense vector
+  search still supports broader semantic matching).
+- Local `data/documents/` and `chroma_db/` storage are intended for a
+  persistent server rather than stateless serverless platforms.
+================================================================================

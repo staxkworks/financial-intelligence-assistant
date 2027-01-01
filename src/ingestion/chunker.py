@@ -1,59 +1,63 @@
-import json
-from pathlib import Path
+"""
+Domain-agnostic text chunker.
+Splits extracted pages into overlapping chunks tagged with document ID,
+source filename, title, page number, and detected section.
+"""
 
-def create_chunks(pages, chunk_size=2000, overlap=300):
-    all_chunks = []
+from typing import List, Dict, Any, Optional
+from config import CHUNK_SIZE, CHUNK_OVERLAP
+
+
+def _section_for_page(page_num: int, sections: Optional[List[Dict[str, Any]]]) -> str:
+    """Find the most recent section heading on or before `page_num`."""
+    if not sections:
+        return "General"
+    current = "General"
+    for sec in sections:
+        if sec.get("page_number", 0) <= page_num:
+            current = sec.get("title", current)
+        else:
+            break
+    return current
+
+
+def create_chunks(
+    pages: List[Dict[str, Any]],
+    doc_id: str,
+    title: str = "",
+    sections: Optional[List[Dict[str, Any]]] = None,
+    chunk_size: int = CHUNK_SIZE,
+    overlap: int = CHUNK_OVERLAP,
+) -> List[Dict[str, Any]]:
+    """Split each page's text into overlapping chunks with clean generic metadata."""
+    all_chunks: List[Dict[str, Any]] = []
+    step = max(chunk_size - overlap, 100)
+
     for page in pages:
-        text = page["text"]
+        text = " ".join((page.get("text") or "").split())
+        if not text:
+            continue
+
+        page_num = int(page.get("page_number", 1))
+        source_name = page.get("source", "document.pdf")
+        section = _section_for_page(page_num, sections)
+
         start = 0
         while start < len(text):
             end = start + chunk_size
             chunk_text = text[start:end]
-            
-            # Extract financial year from source filename if present (e.g., infosys-ar-24.pdf -> FY2024)
-            source_name = page.get("source", "")
-            fy = "FY2024"
-            if "25" in source_name:
-                fy = "FY2025"
-            elif "26" in source_name:
-                fy = "FY2026"
-
-            chunk = {
+            all_chunks.append({
                 "text": chunk_text,
                 "metadata": {
-                    "company": "Infosys",
-                    "financial_year": fy,
-                    "page_number": page["page_number"],
-                    "source": source_name
-                }
-            }
+                    "doc_id": doc_id,
+                    "title": title or source_name,
+                    "source": source_name,
+                    "page_number": page_num,
+                    "section": section,
+                },
+            })
+            if end >= len(text):
+                break
+            start += step
 
-            all_chunks.append(chunk)
-            start += chunk_size - overlap
     return all_chunks
-
-def chunk_all_extracted_files(processed_dir="data/processed"):
-    proc_path = Path(processed_dir)
-    extracted_files = list(proc_path.glob("*-extracted.json"))
-    
-    if not extracted_files:
-        print(f"No extracted JSON files found in {processed_dir}")
-        return
-
-    for file_path in extracted_files:
-        print(f"Processing chunks for: {file_path.name}...")
-        with open(file_path, "r", encoding="utf-8") as file:
-            pages = json.load(file)
-            
-        chunks = create_chunks(pages)
-        
-        output_path = proc_path / f"{file_path.stem.replace('-extracted', '')}-chunks.json"
-        with open(output_path, "w", encoding="utf-8") as file:
-            json.dump(chunks, file, indent=4, ensure_ascii=False)
-            
-        print(f"  - Created {len(chunks)} chunks.")
-        print(f"  - Saved to {output_path}")
-
-if __name__ == "__main__":
-    chunk_all_extracted_files()
-    # print("\nAll files chunked successfully.")

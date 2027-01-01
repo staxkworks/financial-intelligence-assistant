@@ -1,148 +1,127 @@
 """
-Simple in-memory document store for user-uploaded annual report PDFs.
+Per-document isolated storage manager built directly on top of `src/`.
 
-How it works:
-1. When a user uploads a PDF in the React chat box, we extract text page-by-page
-   using PyMuPDF (`pymupdf`).
-2. Each page is split into small overlapping text chunks so we can find the most
-   relevant sections for any question without exceeding LLM token limits.
-3. All chunks are stored in memory in `UPLOADED_DOCS` keyed by a short `doc_id`.
+Each uploaded PDF is saved in its own folder:
+    <STORAGE_DIR>/<doc_id>/data.json
+And indexed in its own isolated ChromaDB collection:
+    doc_<doc_id>
+So data and search results from different documents NEVER mix.
 """
 
-import re
+import json
+import shutil
 import uuid
-from typing import Dict, List, Any
-import pymupdf  # PyMuPDF library for fast PDF text extraction
+from pathlib import Path
+from typing import Dict, Any, List, Optional
+
+from config import STORAGE_DIR
+from src.ingestion.pdf_parser import extract_pdf_data
+from src.ingestion.chunker import create_chunks
+from src.retrieval.vector_store import index_document_chunks, delete_doc_collection
 
 
-# In-memory dictionary holding all uploaded reports for the current server session.
-# Structure: { doc_id: { "doc_id": str, "filename": str, "num_pages": int, "chunks": list } }
-UPLOADED_DOCS: Dict[str, Dict[str, Any]] = {}
-
-# Common English stop words ignored when scoring keyword relevance
-STOP_WORDS = {
-    "the", "a", "an", "is", "are", "was", "were", "in", "on", "at", "to", "for",
-    "of", "and", "or", "by", "with", "from", "as", "what", "which", "how", "did",
-    "does", "do", "this", "that", "these", "those", "be", "been", "has", "have",
-    "had", "it", "its", "their", "about", "tell", "me", "give", "show", "please",
-}
+def _doc_path(doc_id: str) -> Path:
+    """Return the path to a document's isolated JSON file."""
+    return STORAGE_DIR / doc_id / "data.json"
 
 
-def chunk_text(text: str, chunk_size: int = 1200, overlap: int = 200) -> List[str]:
-    """Split a long page string into overlapping character chunks."""
-    cleaned = " ".join(text.split())  # Normalize extra spaces and newlines
-    if not cleaned:
-        return []
-    if len(cleaned) <= chunk_size:
-        return [cleaned]
-
-    chunks = []
-    start = 0
-    while start < len(cleaned):
-        end = start + chunk_size
-        chunks.append(cleaned[start:end])
-        if end >= len(cleaned):
-            break
-        start += chunk_size - overlap  # Step forward while keeping overlap
-    return chunks
+def _summary(record: Dict[str, Any]) -> Dict[str, Any]:
+    """Return lightweight document metadata for lists and headers."""
+    return {
+        "doc_id": record["doc_id"],
+        "filename": record["filename"],
+        "title": record["title"],
+        "entity": record["entity"],
+        "num_pages": record["num_pages"],
+        "word_count": record["word_count"],
+        "table_count": record["table_count"],
+        "chunk_count": len(record.get("chunks", [])),
+        "sections": record.get("sections", []),
+        "vector_indexed": record.get("vector_indexed", False),
+    }
 
 
 def add_uploaded_pdf(filename: str, file_bytes: bytes) -> Dict[str, Any]:
     """
-    Parse an uploaded PDF from raw bytes, chunk its pages, and save it in memory.
-    Returns a summary dictionary with `doc_id`, `filename`, `num_pages`, and `num_chunks`.
+    Validate, parse, chunk, store, and index a single uploaded PDF in isolation.
+    Uses the existing `src/ingestion` and `src/retrieval` modules.
     """
-    # Open the PDF directly from memory bytes (no temporary file needed on disk)
-    pdf_doc = pymupdf.open(stream=file_bytes, filetype="pdf")
-    num_pages = len(pdf_doc)
-    chunks: List[Dict[str, Any]] = []
+    # 1. Extract text, tables, and auto-derived metadata via src/ingestion/pdf_parser.py
+    parsed = extract_pdf_data(file_bytes=file_bytes, filename=filename)
 
-    for page_index in range(num_pages):
-        page = pdf_doc[page_index]
-        page_text = page.get_text("text") or ""
-        page_chunks = chunk_text(page_text)
-
-        for chunk in page_chunks:
-            chunks.append({
-                "text": chunk,
-                "page_number": page_index + 1,  # 1-based page number for citations
-                "source": filename,
-                "financial_year": "Uploaded PDF",
-            })
-
-    pdf_doc.close()
-
-    # Generate a short unique ID for this uploaded report
+    # 2. Generate a unique isolated document ID
     doc_id = str(uuid.uuid4())[:8]
-    UPLOADED_DOCS[doc_id] = {
+
+    # 3. Chunk text with generic metadata via src/ingestion/chunker.py
+    chunks = create_chunks(
+        pages=parsed["pages"],
+        doc_id=doc_id,
+        title=parsed["title"],
+        sections=parsed["sections"],
+    )
+
+    # 4. Index chunks in an isolated ChromaDB collection (optional; falls back cleanly)
+    vector_indexed = index_document_chunks(doc_id=doc_id, chunks=chunks)
+
+    # 5. Save per-document JSON to disk so results stay isolated & survive restarts
+    record = {
         "doc_id": doc_id,
-        "filename": filename,
-        "num_pages": num_pages,
+        "filename": parsed["filename"],
+        "title": parsed["title"],
+        "entity": parsed["entity"],
+        "num_pages": parsed["num_pages"],
+        "word_count": parsed["word_count"],
+        "table_count": parsed["table_count"],
+        "sections": parsed["sections"],
+        "page_stats": [
+            {
+                "page_number": p["page_number"],
+                "word_count": p["word_count"],
+                "table_count": p["table_count"],
+            }
+            for p in parsed["pages"]
+        ],
+        "tables": parsed["tables"],
         "chunks": chunks,
+        "vector_indexed": vector_indexed,
     }
 
-    return {
-        "doc_id": doc_id,
-        "filename": filename,
-        "num_pages": num_pages,
-        "num_chunks": len(chunks),
-    }
+    out_file = _doc_path(doc_id)
+    out_file.parent.mkdir(parents=True, exist_ok=True)
+    out_file.write_text(json.dumps(record, ensure_ascii=False), encoding="utf-8")
+
+    return _summary(record)
 
 
-def search_uploaded_doc(doc_id: str, query: str, top_k: int = 8) -> List[Dict[str, Any]]:
-    """
-    Find the top-k most relevant chunks from a specific uploaded PDF using
-    simple keyword matching (plus a bonus if the exact query phrase appears).
-    """
-    doc = UPLOADED_DOCS.get(doc_id)
-    if not doc:
-        return []
-
-    chunks = doc["chunks"]
-    if not chunks:
-        return []
-
-    # Extract meaningful lowercase query tokens
-    raw_tokens = re.findall(r"[a-z0-9]+", query.lower())
-    keywords = [t for t in raw_tokens if t not in STOP_WORDS and len(t) > 1]
-    query_lower = query.lower().strip()
-
-    # If the user asked something very generic (e.g., "summarize this report"),
-    # return the opening pages + a few evenly spaced chunks across the report.
-    if not keywords:
-        return chunks[:top_k]
-
-    scored = []
-    for idx, chunk in enumerate(chunks):
-        text_lower = chunk["text"].lower()
-        # Count how many unique keywords appear and their total frequency
-        unique_hits = sum(1 for kw in set(keywords) if kw in text_lower)
-        total_hits = sum(text_lower.count(kw) for kw in keywords)
-        phrase_bonus = 5 if query_lower in text_lower else 0
-        score = (unique_hits * 3) + total_hits + phrase_bonus
-        scored.append((score, idx, chunk))
-
-    # Sort highest score first; tie-break by earlier page order
-    scored.sort(key=lambda item: (-item[0], item[1]))
-
-    # Take top_k chunks (if everything scored 0, still return the first few pages)
-    top_chunks = [item[2] for item in scored[:top_k]]
-    return top_chunks
+def get_document(doc_id: str) -> Optional[Dict[str, Any]]:
+    """Load a single document's full stored record, or None if not found."""
+    path = _doc_path(doc_id)
+    if not path.exists():
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def list_uploaded_docs() -> List[Dict[str, Any]]:
-    """Return metadata for all currently uploaded PDFs."""
-    return [
-        {
-            "doc_id": d["doc_id"],
-            "filename": d["filename"],
-            "num_pages": d["num_pages"],
-            "num_chunks": len(d["chunks"]),
-        }
-        for d in UPLOADED_DOCS.values()
-    ]
+    """List metadata summaries for all uploaded documents."""
+    if not STORAGE_DIR.exists():
+        return []
+    docs = []
+    for folder in sorted(STORAGE_DIR.iterdir()):
+        data_file = folder / "data.json"
+        if data_file.is_file():
+            try:
+                record = json.loads(data_file.read_text(encoding="utf-8"))
+                docs.append(_summary(record))
+            except Exception:
+                continue
+    return docs
 
 
 def delete_uploaded_doc(doc_id: str) -> bool:
-    """Remove an uploaded PDF from memory. Returns True if it existed."""
-    return UPLOADED_DOCS.pop(doc_id, None) is not None
+    """Remove a document's folder and its isolated ChromaDB collection."""
+    folder = STORAGE_DIR / doc_id
+    if not folder.exists():
+        return False
+    shutil.rmtree(folder, ignore_errors=True)
+    delete_doc_collection(doc_id)
+    return True

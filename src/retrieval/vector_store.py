@@ -1,65 +1,82 @@
-import json
-import glob
-import os
-import chromadb
+"""
+Per-document isolated ChromaDB vector store.
 
-from .embeddings import model
+Each uploaded PDF gets its OWN ChromaDB collection named `doc_<doc_id>`,
+so results from different documents can NEVER mix.
+"""
 
+from typing import List, Dict, Any
+from config import CHROMA_DB_PATH
+from .embeddings import get_embedding_model
 
-# 1. Connect to ChromaDB
-client = chromadb.PersistentClient(
-    path="./chroma_db"
-)
-
-collection = client.get_or_create_collection(
-    name="infosys_financial_reports"
-)
+_client = None
 
 
-# 2. Find all chunk files in data/processed
-chunk_files = glob.glob("data/processed/*-chunks.json")
+def _get_client():
+    """Lazily initialize the persistent ChromaDB client."""
+    global _client
+    if _client is None:
+        import chromadb
+        _client = chromadb.PersistentClient(path=CHROMA_DB_PATH)
+    return _client
 
-all_texts = []
-all_embeddings = []
-all_ids = []
-all_metadatas = []
 
-global_idx = 0
+def _collection_name(doc_id: str) -> str:
+    """Build a valid, isolated ChromaDB collection name for a single document."""
+    safe = "".join(ch if ch.isalnum() or ch in "_-" else "_" for ch in doc_id)
+    return f"doc_{safe}"
 
-for file_path in chunk_files:
-    file_name = os.path.basename(file_path)
-    file_prefix = file_name.replace("-chunks.json", "")
-    
-    with open(file_path, "r", encoding="utf-8") as file:
-        chunks = json.load(file)
-    
-    for i, chunk in enumerate(chunks):
-        text = chunk["text"]
-        metadata = chunk.get("metadata", {})
-        # Include source file in metadata if not already present
-        if "source" not in metadata:
-            metadata["source"] = file_name
-            
-        chunk_id = f"{file_prefix}_chunk_{i}"
-        
-        all_texts.append(text)
-        all_metadatas.append(metadata)
-        all_ids.append(chunk_id)
 
-if all_texts:
-    # 3. Generate embeddings in batches (or all at once)
-    print(f"Generating embeddings for {len(all_texts)} total chunks across {len(chunk_files)} files...")
-    all_embeddings = model.encode(all_texts).tolist()
+def index_document_chunks(doc_id: str, chunks: List[Dict[str, Any]]) -> bool:
+    """
+    Embed and store chunks in an isolated collection for `doc_id`.
+    Returns True if ChromaDB indexing succeeded, False if it fell back cleanly.
+    """
+    if not chunks:
+        return False
+    try:
+        client = _get_client()
+        col_name = _collection_name(doc_id)
 
-    # 4. Store everything in ChromaDB
-    collection.upsert(
-        ids=all_ids,
-        documents=all_texts,
-        embeddings=all_embeddings,
-        metadatas=all_metadatas
-    )
+        # Recreate collection cleanly if the same doc_id is re-indexed
+        try:
+            client.delete_collection(col_name)
+        except Exception:
+            pass
 
-#     print("Successfully inserted chunks!")
-#     print("Total chunks in collection:", collection.count())
-# else:
-#     print("No chunks found to insert.")
+        collection = client.get_or_create_collection(name=col_name)
+        texts = [c["text"] for c in chunks]
+        metadatas = [c["metadata"] for c in chunks]
+        ids = [f"{doc_id}_chunk_{i}" for i in range(len(chunks))]
+
+        model = get_embedding_model()
+        embeddings = model.encode(texts).tolist()
+
+        collection.add(
+            ids=ids,
+            documents=texts,
+            embeddings=embeddings,
+            metadatas=metadatas,
+        )
+        return True
+    except Exception as exc:
+        print(f"Warning: vector indexing skipped for {doc_id} ({exc})")
+        return False
+
+
+def get_doc_collection(doc_id: str):
+    """Return the ChromaDB collection for `doc_id`, or None if unavailable."""
+    try:
+        client = _get_client()
+        return client.get_collection(name=_collection_name(doc_id))
+    except Exception:
+        return None
+
+
+def delete_doc_collection(doc_id: str) -> None:
+    """Delete the isolated ChromaDB collection for `doc_id` if it exists."""
+    try:
+        client = _get_client()
+        client.delete_collection(name=_collection_name(doc_id))
+    except Exception:
+        pass
