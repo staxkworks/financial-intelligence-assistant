@@ -78,7 +78,32 @@ function GroupedBarChart({ chartData, category }) {
   const maxBarW = 46;
   const barW = Math.min(maxBarW, (groupW * 0.62 - barGap * (years.length - 1)) / years.length);
 
-  const truncate = (s, n = 18) => (s.length > n ? `${s.slice(0, n - 1)}…` : s);
+  const wrapLabel = (label, maxChars = 16) => {
+    const words = label.split(/\s+/);
+    const lines = [];
+    let current = '';
+    for (const word of words) {
+      const candidate = current ? `${current} ${word}` : word;
+      if (candidate.length <= maxChars) {
+        current = candidate;
+      } else {
+        if (current) lines.push(current);
+        current = word;
+      }
+      if (lines.length === 2) break;
+    }
+    if (lines.length < 2 && current) lines.push(current);
+    // Truncate only the second line if it overflows or words remained
+    const joined = lines.join(' ');
+    if (joined.length < label.length && lines.length > 0) {
+      const last = lines[lines.length - 1];
+      lines[lines.length - 1] =
+        last.length > maxChars - 1 ? `${last.slice(0, maxChars - 2)}…` : `${last}…`;
+    }
+    return lines;
+  };
+
+  const showDirectLabels = metrics.length <= 3;
 
   return (
     <div className="relative">
@@ -184,18 +209,32 @@ function GroupedBarChart({ chartData, category }) {
                         opacity={hovered && !isGroupHovered ? 0.55 : 1}
                         className="transition-opacity duration-150"
                       />
+                      {showDirectLabels && (
+                        <text
+                          x={x + barW / 2}
+                          y={y - 6}
+                          textAnchor="middle"
+                          className="fill-ink-500 text-[9.5px] font-mono font-medium"
+                        >
+                          {formatCompactNumber(val)}
+                        </text>
+                      )}
                     </g>
                   );
                 })}
 
-                {/* X-Axis label */}
+                {/* X-Axis label (wrapped cleanly up to 2 lines) */}
                 <text
                   x={groupCenter}
-                  y={padT + innerH + 20}
+                  y={padT + innerH + 18}
                   textAnchor="middle"
                   className="fill-ink-600 text-[10.5px] font-medium"
                 >
-                  {truncate(m, Math.max(14, Math.floor(groupW / 7)))}
+                  {wrapLabel(m, Math.max(15, Math.floor(groupW / 6.8))).map((line, li) => (
+                    <tspan key={li} x={groupCenter} dy={li === 0 ? 0 : 13}>
+                      {line}
+                    </tspan>
+                  ))}
                 </text>
               </g>
             );
@@ -230,12 +269,14 @@ export default function TrendsView({ data, loading, error, onRetry }) {
   const trends = data?.trends || [];
   const chartData = data?.chart_data || [];
 
-  const [chartCategory, setChartCategory] = useState(categories[0] || 'Revenue');
+  const [chartCategory, setChartCategory] = useState('Revenue');
   const [cardCategory, setCardCategory] = useState('All');
   const [directionFilter, setDirectionFilter] = useState('All');
 
   const activeChartCat = categories.includes(chartCategory)
     ? chartCategory
+    : categories.includes('Revenue')
+    ? 'Revenue'
     : categories[0] || 'Revenue';
 
   const summary = useMemo(() => {

@@ -56,12 +56,12 @@ export default function App() {
     fetchComparison();
   }, [fetchComparison]);
 
-  // Lazy-load trends when opening the Trends tab
+  // Lazy-load trends when opening the Trends tab (avoid infinite retry on error)
   useEffect(() => {
-    if (tab === 'trends' && !trendsLoaded && !trendsLoading) {
+    if (tab === 'trends' && !trendsLoaded && !trendsLoading && !trendsError) {
       fetchTrends();
     }
-  }, [tab, trendsLoaded, trendsLoading, fetchTrends]);
+  }, [tab, trendsLoaded, trendsLoading, trendsError, fetchTrends]);
 
   return (
     <div className="min-h-screen flex flex-col bg-[#f6f7f9] text-ink-900">

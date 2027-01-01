@@ -1,0 +1,118 @@
+================================================================================
+PROJECT REDESIGN NOTES — ANY-PDF ANNUAL REPORT CHAT & UI POLISH
+================================================================================
+
+1. OVERVIEW
+-----------
+This project was redesigned so you can upload ANY annual report PDF directly
+inside the React chat box and immediately ask questions about it—while keeping
+the codebase simple, readable, and well-commented.
+
+If no PDF is uploaded, the chat automatically falls back to the pre-indexed
+Infosys annual reports.
+
+
+2. HOW THE END-TO-END FLOW WORKS
+--------------------------------
+Step 1 (Upload in React):
+  - In `frontend/src/components/ChatView.jsx`, you can either click the
+    paperclip button inside the chat input, click "Upload Annual Report PDF"
+    in the sidebar, or drag-and-drop a `.pdf` file onto the chat panel.
+  - The frontend sends the file as `multipart/form-data` to `POST /api/upload`.
+
+Step 2 (Extract & Chunk in FastAPI):
+  - In `backend/main.py`, `upload_report()` validates the `.pdf` file and passes
+    its bytes to `add_uploaded_pdf()` in `backend/doc_store.py`.
+  - `add_uploaded_pdf()` uses PyMuPDF (`pymupdf`) to read text page-by-page,
+    splits each page into ~1,200-character overlapping chunks (`chunk_text()`),
+    tags each chunk with its 1-based `page_number` and `source` filename, and
+    stores it in the in-memory `UPLOADED_DOCS` dictionary under a short `doc_id`.
+  - It returns `{ doc_id, filename, num_pages, num_chunks }`.
+
+Step 3 (Ask Questions):
+  - When you send a question in `ChatView.jsx`, it calls `POST /api/chat` with
+    `{ question, doc_id }` (or `{ question, financial_year }` if using the
+    default corpus).
+  - In `backend/assistant.py`, `generate_financial_answer()` checks if `doc_id`
+    is provided:
+      * If YES: `search_uploaded_doc()` in `backend/doc_store.py` scores all
+        chunks of that PDF by keyword overlap + exact phrase match and picks
+        the top 8 most relevant chunks.
+      * If NO: it uses the existing `hybrid_search()` over the default corpus.
+  - The selected chunks are formatted with `[Source: ..., Page: ...]` labels and
+    sent to Gemini (`gemini-3.5-flash-lite` -> `gemini-2.5-flash` fallback)
+    using the OpenAI-compatible endpoint.
+  - The answer and page-level `citations` are returned to React and rendered
+    with clean Markdown formatting and collapsible citation cards.
+
+
+3. FILES CREATED OR MODIFIED
+----------------------------
+Backend:
+  - `backend/doc_store.py` (NEW)
+      Simple in-memory store for uploaded PDFs:
+      * `chunk_text()` - splits page text into overlapping chunks.
+      * `add_uploaded_pdf()` - parses PDF bytes with PyMuPDF and stores chunks.
+      * `search_uploaded_doc()` - simple keyword relevance ranker.
+      * `list_uploaded_docs()` / `delete_uploaded_doc()` - list or remove PDFs.
+
+  - `backend/assistant.py` (UPDATED)
+      Added `doc_id` support in `generate_financial_answer()` and updated the
+      system prompt so it works for any company's annual report (not only Infosys).
+
+  - `backend/main.py` (UPDATED)
+      Added:
+      * `POST /api/upload` - accepts a PDF file and returns `doc_id`.
+      * `GET /api/documents` - lists uploaded PDFs in memory.
+      * `DELETE /api/documents/{doc_id}` - removes an uploaded PDF.
+      * Updated `ChatRequest` and `POST /api/chat` to accept `doc_id`.
+
+Frontend:
+  - `frontend/index.html` & `frontend/src/index.css`
+      Added `Inter` and `JetBrains Mono` fonts, custom theme tokens, tabular
+      number alignment, subtle grid background, and smooth fade animations.
+
+  - `frontend/src/utils/format.js`
+      Formatting helpers for currency (`₹`), percentages (`%` / `pp`),
+      whitespace cleanup for metric names, category badge styles, and CSV export.
+
+  - `frontend/src/components/Header.jsx`
+      Sticky top bar with title, `PDF Q&A` badge, segmented tab switcher
+      (`Research Chat`, `Comparison Tables`, `Trends & Charts`), and API status.
+
+  - `frontend/src/components/ChatView.jsx`
+      Redesigned chat box with:
+      * Paperclip PDF attach button inside the composer
+      * Drag-and-drop PDF upload overlay
+      * Active PDF chip with page count and detach (`x`) button
+      * Starter prompts that work for any annual report
+      * Collapsible page citations and copy-to-clipboard button
+
+  - `frontend/src/components/MarkdownText.jsx`
+      Lightweight React Markdown renderer (headings, bold, lists, inline code,
+      and tables) without `dangerouslySetInnerHTML`.
+
+  - `frontend/src/components/ComparisonView.jsx`
+      KPI summary cards, category filter chips, search, sortable columns,
+      computed YoY change badges, and CSV export.
+
+  - `frontend/src/components/TrendsView.jsx`
+      Interactive grouped SVG bar chart with hover tooltips, category tabs,
+      and YoY trend cards.
+
+  - `frontend/src/App.jsx`
+      Clean app shell with preloaded comparison data, lazy-loaded trends, and
+      error/retry handling.
+
+
+4. HOW TO RUN LOCALLY
+---------------------
+1. Start the FastAPI backend (from the project root):
+     .venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+
+2. Start the React frontend (in `frontend/`):
+     npm run dev
+
+3. Open http://localhost:5173 in your browser, attach any annual report `.pdf`
+   in the chat box, and start asking questions!
+================================================================================
