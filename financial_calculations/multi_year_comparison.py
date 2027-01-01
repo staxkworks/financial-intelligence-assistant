@@ -50,7 +50,7 @@ def extract_financial_metrics(records):
                     "Metric": label,
                     "Financial_Year": year,
                     "Value": float(item[1]),
-                    "Source_Report": r.get("source_report", "infosys-annual-report"),
+                    "Source_Report": r.get("source_report", "annual-report"),
                     "Page": r.get("page_number")
                 })
             except (ValueError, TypeError):
@@ -104,7 +104,7 @@ def create_plotly_charts(df):
         color="Category",
         barmode="group",
         hover_data=["Metric"],
-        title="Infosys Multi-Year Financial Comparison",
+        title="Multi-Year Financial Comparison",
         labels={"Value": "Reported Amount (₹ Crore / Units)", "Financial_Year": "Financial Year"}
     )
     fig.update_layout(template="plotly_white")

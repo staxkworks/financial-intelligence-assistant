@@ -64,7 +64,7 @@ def process_all_financial_calculations():
     for r in records:
         filename = r.get("table_filename")
         page = r.get("page_number")
-        source = r.get("source_report", "infosys-annual-report")
+        source = r.get("source_report", "annual-report")
         label = r.get("metric_label", "")
         label_lower = label.lower()
         raw_values = r.get("extracted_values", [])

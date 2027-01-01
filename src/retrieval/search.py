@@ -157,7 +157,7 @@ def hybrid_search(user_query: str, top_k: int = 5, financial_year: Optional[str]
             seen.add(snippet)
             meta = doc_meta_map.get(doc, {})
             formatted_meta = {
-                "source": meta.get("source", "Infosys Annual Report"),
+                "source": meta.get("source", "Annual Report"),
                 "financial_year": meta.get("financial_year", "Unknown"),
                 "page_number": meta.get("page_number", "Unknown")
             }

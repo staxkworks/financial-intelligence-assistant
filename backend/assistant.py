@@ -1,7 +1,7 @@
 """
 LLM answer generation for both:
 1. Any user-uploaded annual report PDF (via `doc_id` in `backend/doc_store.py`)
-2. The default pre-indexed Infosys annual reports (via `src.retrieval.search.hybrid_search`)
+2. The default pre-indexed annual reports (via `src.retrieval.search.hybrid_search`)
 """
 
 import os
@@ -72,7 +72,7 @@ def generate_financial_answer(
             for c in matched_chunks
         ]
 
-    # Path B: Default pre-indexed Infosys corpus (when no PDF is uploaded)
+    # Path B: Default pre-indexed corpus (when no PDF is uploaded)
     else:
         hybrid_search = _get_hybrid_search()
         if hybrid_search is not None:

@@ -28,7 +28,7 @@ import {
 } from 'lucide-react';
 import MarkdownText from './MarkdownText.jsx';
 
-// Year filter options when querying the default pre-indexed Infosys corpus
+// Year filter options when querying the default pre-indexed corpus
 const YEARS = ['FY2026', 'FY2025', 'FY2024'];
 
 // Starter prompts that work for any company's annual report
@@ -55,7 +55,7 @@ const SAMPLE_PROMPTS = [
 const INITIAL_MESSAGE = {
   role: 'assistant',
   content:
-    'Attach any **annual report PDF** using the paperclip button (or drag & drop it here) and ask any financial question. If no PDF is attached, I will search the default Infosys reports.',
+    'Attach any **annual report PDF** using the paperclip button (or drag & drop it here) and ask any financial question. If no PDF is attached, I will search the default pre-indexed reports.',
   citations: [],
   isWelcome: true,
 };
@@ -354,7 +354,7 @@ export default function ChatView() {
           ) : (
             <div className="mt-3">
               <label className="block text-[11px] font-medium text-ink-500 mb-1.5">
-                Default Infosys Corpus Year
+                Default Corpus Year
               </label>
               <select
                 value={selectedYear}

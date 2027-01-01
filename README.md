@@ -16,13 +16,11 @@ performance.
 This project simplifies financial research through intelligent document
 retrieval, LLM-powered analysis, and Python-based financial calculations.
 
-## Initial Dataset
+## Supported Documents
 
-- Infosys FY2023–24 Annual Report (infosys-ar-24.pdf)
-- Infosys FY2024–25 Annual Report (infosys-ar-25.pdf)
-- Infosys FY2025–26 Annual Report (infosys-ar-26.pdf)
-
-Place source PDFs in `data/raw/` before running the ingestion scripts.
+Upload any corporate annual report PDF directly inside the React chat box to ask
+questions with page-level citations. You can optionally place source PDFs in
+`data/raw/` before running the batch ingestion scripts.
 
 ## Key Features
 

@@ -92,7 +92,7 @@ export default function ComparisonView({ data, loading, error, onRetry }) {
 
   const handleExport = () => {
     const exportRows = filteredRows.map((r) => ({ ...r, Metric: r._cleanMetric }));
-    exportToCsv('infosys_financial_comparison.csv', columns, exportRows);
+    exportToCsv('financial_comparison.csv', columns, exportRows);
   };
 
   // Summary metrics

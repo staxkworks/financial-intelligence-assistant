@@ -64,9 +64,8 @@ def extract_table_financials(csv_path, category):
     page_match = re.search(r'page_(\d+)', filename)
     page_num = int(page_match.group(1)) if page_match else None
 
-    # Guess source report based on page number or convention (Infosys AR 24/25/26)
-    # Typically AR-24, AR-25, AR-26 cover different page ranges or we can tag general source
-    source_report = "infosys-annual-report"
+    # Default source report label when not inferred from filename
+    source_report = "annual-report"
 
     extracted_records = []
     
